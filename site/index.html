@@ -150,6 +150,7 @@
     <nav class="nav-links" aria-label="Main navigation">
       <a href="#search">Find research</a>
       <a href="#updates">Latest updates</a>
+      <a href="#learn">Understand research</a>
       <a href="#help">Help</a>
     </nav>
   </div>
@@ -227,6 +228,11 @@
       <span class="schedule-badge">Daily · Around 08:00 Romania time*</span>
     </div>
     <p class="help">*The automated schedule uses 06:00 UTC, which is 08:00 in Romania during winter and 09:00 during summer time. GitHub Actions may start a scheduled task a little later.</p>
+    <div class="action-row" aria-label="Research schedule links">
+      <a class="btn btn-primary" href="https://github.com/artclass11/CANCER/actions/workflows/daily-research.yml" target="_blank" rel="noopener noreferrer">See the daily update schedule</a>
+      <a class="btn btn-secondary" href="https://github.com/artclass11/CANCER/tree/main/research/daily" target="_blank" rel="noopener noreferrer">Browse previous daily reports</a>
+    </div>
+    <p class="help">You do not need to press anything. The daily collection runs automatically. The schedule page shows whether a run actually succeeded.</p>
   </section>
 
   <section class="section" id="updates">
@@ -245,6 +251,52 @@
         <p class="empty">Loading the latest public research records…</p>
       </div>
       <p class="help" id="digest-link"></p>
+    </div>
+  </section>
+
+  <section class="section" id="learn">
+    <div class="section-heading">
+      <div>
+        <h2>How to understand a research result</h2>
+        <p>Research findings are not all equally strong. These simple descriptions can help you read a headline without mistaking an early idea for a proven treatment.</p>
+      </div>
+    </div>
+    <div class="grid">
+      <article class="feature">
+        <span class="feature-icon" aria-hidden="true">1</span>
+        <h3>Laboratory research</h3>
+        <p>Scientists study cells, tissue or computer models. This can reveal an idea, but it does not show that the idea helps people.</p>
+      </article>
+      <article class="feature">
+        <span class="feature-icon" aria-hidden="true">2</span>
+        <h3>Animal or preclinical research</h3>
+        <p>A possible treatment is tested before human trials. Many results at this stage do not become safe, effective treatments for people.</p>
+      </article>
+      <article class="feature">
+        <span class="feature-icon" aria-hidden="true">3</span>
+        <h3>Early human study</h3>
+        <p>Small early studies mainly examine safety, dose or how a treatment behaves. They usually cannot prove that it works.</p>
+      </article>
+      <article class="feature">
+        <span class="feature-icon" aria-hidden="true">4</span>
+        <h3>Larger clinical trial</h3>
+        <p>Researchers compare outcomes in people under a planned study. The results apply to the people and cancer types actually studied.</p>
+      </article>
+      <article class="feature">
+        <span class="feature-icon" aria-hidden="true">5</span>
+        <h3>Review of many studies</h3>
+        <p>A systematic review brings several studies together. Its conclusions still depend on the quality and similarity of those studies.</p>
+      </article>
+      <article class="feature">
+        <span class="feature-icon" aria-hidden="true">6</span>
+        <h3>Approved use</h3>
+        <p>A regulator has reviewed evidence for a specific use. Approval does not mean a treatment works for every cancer or every person.</p>
+      </article>
+    </div>
+    <p class="help">A promising headline, a computer prediction, a registered clinical trial, and an approved treatment are different things. Always open the original source and ask a qualified oncology professional about personal medical decisions.</p>
+    <div class="action-row">
+      <a class="btn btn-secondary" href="https://github.com/artclass11/CANCER/blob/main/research/HISTORY.md" target="_blank" rel="noopener noreferrer">Explore the history of cancer research</a>
+      <a class="btn btn-secondary" href="https://www.cancer.gov/about-cancer/treatment/clinical-trials/what-are-trials" target="_blank" rel="noopener noreferrer">Learn what clinical trials are</a>
     </div>
   </section>
 
