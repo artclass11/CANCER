@@ -1,0 +1,11 @@
+{
+  "status": "waiting_for_first_collection",
+  "report_date": null,
+  "counts": {
+    "new_publications_collected": 0,
+    "changed_trials_collected": 0
+  },
+  "publications": [],
+  "trials": [],
+  "notice": "The first automatic collection will appear after the daily research workflow completes."
+}
