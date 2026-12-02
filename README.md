@@ -74,11 +74,11 @@ AI models may later be used as optional, replaceable research assistants. They m
 
 ### Foundation
 - [x] Public repository and project safety scope
-- [ ] Historical timeline with verified source links
-- [ ] PubMed and ClinicalTrials.gov connectors
-- [ ] Minimal responsive search interface
-- [ ] Daily GitHub Actions research collector
-- [ ] Automated tests and CI
+- [x] Historical timeline with verified source links
+- [x] PubMed and ClinicalTrials.gov connectors (initial implementation)
+- [x] Minimal responsive search interface
+- [x] Daily GitHub Actions research collector (first scheduled run pending)
+- [x] Automated tests and CI (execution evidence pending)
 
 ### Evidence and data
 - [ ] Evidence records with source IDs, retrieval dates and version history
