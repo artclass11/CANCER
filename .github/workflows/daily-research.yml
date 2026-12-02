@@ -59,13 +59,21 @@ jobs:
           git push
 
       - name: Configure GitHub Pages
+        id: pages
         uses: actions/configure-pages@v5
+        continue-on-error: true
+
+      - name: Explain one-time Pages setup
+        if: steps.pages.outcome != 'success'
+        run: echo "::notice title=One-time setup required::Enable GitHub Pages in repository Settings > Pages and choose GitHub Actions as the publishing source."
 
       - name: Upload public website
+        if: steps.pages.outcome == 'success'
         uses: actions/upload-pages-artifact@v4
         with:
           path: site
 
       - name: Publish public website
+        if: steps.pages.outcome == 'success'
         id: deployment
         uses: actions/deploy-pages@v4
