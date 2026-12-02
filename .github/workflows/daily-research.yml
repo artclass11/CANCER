@@ -8,6 +8,8 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
   group: cancer-daily-research
@@ -17,6 +19,8 @@ jobs:
   collect:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    environment:
+      name: github-pages
     steps:
       - name: Check out repository
         uses: actions/checkout@v7
@@ -53,3 +57,15 @@ jobs:
           git diff --cached --check
           git commit -m "Update daily cancer research index [skip ci]"
           git push
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload public website
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+
+      - name: Publish public website
+        id: deployment
+        uses: actions/deploy-pages@v4
