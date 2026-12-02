@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f5f7f5">
+  <meta name="description" content="Open-source cancer literature and clinical-trial research discovery.">
+  <title>CANCER Research Atlas</title>
+  <style>
+    :root{color-scheme:light;--bg:#f5f7f5;--paper:#fff;--ink:#17221d;--muted:#607067;--line:#dce4df;--accent:#315b48;--soft:#eaf1ec}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
+    main{max-width:980px;margin:0 auto;padding:40px 22px 72px}.top{display:flex;align-items:center;justify-content:space-between;gap:14px;border-bottom:1px solid var(--line);padding-bottom:18px}
+    .brand{font-weight:750;letter-spacing:.13em;font-size:13px}.status{font-size:12px;color:var(--muted);background:var(--soft);border-radius:100px;padding:6px 10px}
+    h1{font-size:clamp(34px,6vw,58px);letter-spacing:-.055em;line-height:1.04;margin:36px 0 14px;max-width:760px}
+    .lead{max-width:680px;color:var(--muted);font-size:18px}.sources{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:30px}
+    .panel{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:20px;min-width:0}.panel h2{margin:0 0 5px;font-size:19px}.sub{color:var(--muted);font-size:13px;margin:0 0 16px}
+    label{display:block;font-size:13px;font-weight:650;margin-bottom:7px}form{display:flex;gap:8px}input{min-width:0;flex:1;padding:12px 13px;border:1px solid var(--line);border-radius:10px;font:inherit;background:#fff}
+    button{padding:11px 15px;border:0;border-radius:10px;background:var(--accent);color:white;font-weight:650;cursor:pointer}button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #90b4a0;outline-offset:2px}
+    .results{margin-top:20px}.result{padding:15px 0;border-top:1px solid var(--line)}.result:first-child{border-top:0}.result a{color:var(--accent);font-weight:700;text-decoration:none}.result a:hover{text-decoration:underline}
+    .meta{font-size:12px;color:var(--muted);margin:5px 0}.notice{font-size:12px;color:var(--muted);margin-top:24px;padding-top:16px;border-top:1px solid var(--line)}
+    .empty{color:var(--muted);font-size:14px}.error{color:#8f2d25;font-size:14px}.footer{margin-top:36px;color:var(--muted);font-size:12px}
+    @media(max-width:700px){main{padding-top:24px}.sources{grid-template-columns:1fr}.top{align-items:flex-start}}
+  </style>
+</head>
+<body>
+<main>
+  <header class="top">
+    <div class="brand">CANCER / RESEARCH ATLAS</div>
+    <div class="status">Open research · Evidence first</div>
+  </header>
+  <h1>Make cancer research easier to find.</h1>
+  <p class="lead">Search the scientific literature and registered clinical studies. Explore the evidence, follow the original sources, and keep discovery separate from clinical decisions.</p>
+
+  <section class="sources" aria-label="Research search">
+    <article class="panel">
+      <h2>Scientific literature</h2>
+      <p class="sub">Search indexed biomedical publications through PubMed.</p>
+      <form id="literature-form">
+        <label for="literature-query" hidden>Search publications</label>
+        <input id="literature-query" name="q" minlength="2" maxlength="200" value="cancer immunotherapy" required>
+        <button type="submit">Search</button>
+      </form>
+      <div id="literature-results" class="results" aria-live="polite"><p class="empty">Search to see publications.</p></div>
+    </article>
+
+    <article class="panel">
+      <h2>Clinical studies</h2>
+      <p class="sub">Explore registered studies from ClinicalTrials.gov.</p>
+      <form id="trials-form">
+        <label for="trials-query" hidden>Search clinical studies</label>
+        <input id="trials-query" name="q" minlength="2" maxlength="200" value="breast cancer" required>
+        <button type="submit">Search</button>
+      </form>
+      <div id="trials-results" class="results" aria-live="polite"><p class="empty">Search to see registered studies.</p></div>
+    </article>
+  </section>
+
+  <p class="notice"><strong>Research-only notice:</strong> This site does not diagnose cancer, interpret personal test results, recommend or rank treatment, provide dosing, or determine eligibility for a clinical trial. A trial listing is not proof that an intervention works. Discuss personal medical questions with a qualified oncology team. Do not enter names, medical records, scans or other identifiable patient information.</p>
+  <footer class="footer">CANCER Research Atlas · Open source · <a href="https://github.com/artclass11/CANCER">GitHub repository</a> · Sources: <a href="https://pubmed.ncbi.nlm.nih.gov/">PubMed</a> and <a href="https://clinicaltrials.gov/">ClinicalTrials.gov</a></footer>
+</main>
+<script>
+  function node(tag, className, text) {
+    const element = document.createElement(tag);
+    if (className) element.className = className;
+    if (text !== undefined) element.textContent = text;
+    return element;
+  }
+  async function runSearch(kind, query, target) {
+    target.replaceChildren(node("p", "empty", "Searching public research records…"));
+    try {
+      const response = await fetch("/api/" + kind + "?q=" + encodeURIComponent(query) + "&limit=15");
+      const payload = await response.json();
+      if (!response.ok) throw new Error(payload.detail || "The research source is temporarily unavailable.");
+      target.replaceChildren();
+      if (!payload.items || payload.items.length === 0) {
+        target.append(node("p", "empty", "No records found for this search."));
+        return;
+      }
+      for (const item of payload.items) {
+        const article = node("article", "result");
+        const link = node("a", "", item.title || "Untitled record");
+        link.href = item.url;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        article.append(link);
+        const facts = [];
+        if (item.journal) facts.push(item.journal);
+        if (item.publication_date) facts.push(item.publication_date);
+        if (item.id) facts.push(kind === "literature" ? "PMID " + item.id : item.id);
+        if (item.status) facts.push(item.status.replaceAll("_", " "));
+        if (item.study_type) facts.push(item.study_type.replaceAll("_", " "));
+        if (item.last_update) facts.push("Updated " + item.last_update);
+        article.append(node("p", "meta", facts.join(" · ")));
+        if (item.doi) article.append(node("p", "meta", "DOI: " + item.doi));
+        target.append(article);
+      }
+    } catch (error) {
+      target.replaceChildren(node("p", "error", error.message));
+    }
+  }
+  document.getElementById("literature-form").addEventListener("submit", event => {
+    event.preventDefault();
+    const q = document.getElementById("literature-query").value.trim();
+    runSearch("literature", q, document.getElementById("literature-results"));
+  });
+  document.getElementById("trials-form").addEventListener("submit", event => {
+    event.preventDefault();
+    const q = document.getElementById("trials-query").value.trim();
+    runSearch("trials", q, document.getElementById("trials-results"));
+  });
+</script>
+</body>
+</html>
