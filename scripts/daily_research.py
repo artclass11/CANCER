@@ -310,6 +310,9 @@ def main() -> int:
     DAILY_DIR.mkdir(parents=True, exist_ok=True)
     report_path = DAILY_DIR / f"{today.isoformat()}.md"
     report_path.write_text(report, encoding="utf-8")
+    public_daily_dir = ROOT / "site" / "daily"
+    public_daily_dir.mkdir(parents=True, exist_ok=True)
+    (public_daily_dir / f"{today.isoformat()}.md").write_text(report, encoding="utf-8")
 
     # Publish a small, same-origin JSON feed for the public website. It contains
     # only public bibliographic and registry metadata, never patient data.
@@ -326,7 +329,7 @@ def main() -> int:
         },
         "publications": new_papers,
         "trials": changed_trials,
-        "report_url": f"../daily/{today.isoformat()}.md",
+        "report_url": f"daily/{today.isoformat()}.md",
         "notice": (
             "Automated public-record discovery only. It does not assess efficacy, "
             "make treatment recommendations or determine trial eligibility."
