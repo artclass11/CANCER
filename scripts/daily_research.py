@@ -143,16 +143,17 @@ def trial_last_update(status: dict[str, Any]) -> str | None:
 def fetch_trials(
     client: httpx.Client, start: date, end: date
 ) -> tuple[list[dict[str, Any]], int]:
-    date_range = f"AREA[LastUpdateSubmitDate]RANGE[{start.isoformat()},{end.isoformat()}]"
+    date_range = f"AREA[LastUpdatePostDate]RANGE[{start.isoformat()},{end.isoformat()}]"
     payload = get_json(
         client,
         CLINICAL_TRIALS,
         {
             "query.cond": "cancer",
-            "filter.advanced": date_range,
+            "query.term": date_range,
             "pageSize": 100,
             "format": "json",
-            "sort": "LastUpdateSubmitDate:desc",
+            "countTotal": "true",
+            "sort": "LastUpdatePostDate:desc",
         },
     )
     total = int(payload.get("totalCount", 0) or 0)
