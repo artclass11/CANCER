@@ -135,7 +135,8 @@ def _normalise_trial(study: dict[str, Any]) -> dict[str, Any]:
         "study_type": design.get("studyType"),
         "phases": design.get("phases", []) or [],
         "conditions": conditions.get("conditions", []) or [],
-        "last_update": status.get("studyFirstPostDateStruct", {}).get("date")
+        "last_update": (status.get("lastUpdatePostDateStruct") or {}).get("date")
+        or status.get("studyLastUpdateSubmitDate")
         or status.get("lastUpdateSubmitDate"),
         "lead_sponsor": (sponsor.get("leadSponsor") or {}).get("name"),
         "url": f"https://clinicaltrials.gov/study/{nct_id}" if nct_id else "https://clinicaltrials.gov/",
