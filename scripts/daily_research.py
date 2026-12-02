@@ -310,6 +310,29 @@ def main() -> int:
     DAILY_DIR.mkdir(parents=True, exist_ok=True)
     report_path = DAILY_DIR / f"{today.isoformat()}.md"
     report_path.write_text(report, encoding="utf-8")
+
+    # Publish a small, same-origin JSON feed for the public website. It contains
+    # only public bibliographic and registry metadata, never patient data.
+    latest_payload = {
+        "generated_at_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "report_date": today.isoformat(),
+        "window_start": start.isoformat(),
+        "window_end": end.isoformat(),
+        "counts": {
+            "pubmed_matching_records": paper_total,
+            "new_publications_collected": len(new_papers),
+            "clinicaltrials_matching_records": trial_total,
+            "changed_trials_collected": len(changed_trials),
+        },
+        "publications": new_papers,
+        "trials": changed_trials,
+        "report_url": f"../daily/{today.isoformat()}.md",
+        "notice": (
+            "Automated public-record discovery only. It does not assess efficacy, "
+            "make treatment recommendations or determine trial eligibility."
+        ),
+    }
+    save_json(ROOT / "site" / "data" / "latest.json", latest_payload)
     save_json(STATE_DIR / "seen_pmids.json", all_pmids)
     save_json(STATE_DIR / "seen_trials.json", known_trials)
 
