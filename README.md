@@ -124,3 +124,23 @@ AI models may later be used as optional, replaceable research assistants. They m
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md), [RESEARCH_ETHICS.md](RESEARCH_ETHICS.md) and [SECURITY.md](SECURITY.md). We welcome contributions from oncology clinicians, cancer biologists, bioinformaticians, data scientists, software engineers, statisticians, patients and advocates.
+
+## Use the website (no technical setup)
+
+The public website is designed for visitors who do not use GitHub or programming tools. After GitHub Pages is enabled, open:
+
+**https://artclass11.github.io/CANCER/**
+
+One-time repository setup by an owner:
+1. Open the repository **Settings**.
+2. Select **Pages** in the sidebar.
+3. Under **Build and deployment**, set **Source** to **GitHub Actions**.
+4. Save the setting. The next website deployment will publish the public site.
+
+The repository is public, so the website and its content are public. Do not add private health information or patient records.
+
+## Daily schedule
+
+GitHub Actions runs the research collector every day at **06:00 UTC** (08:00 in Bucharest during standard time, 09:00 during summer time). It collects new PubMed records and recently updated ClinicalTrials.gov records, writes a dated research digest, and refreshes the website feed. The workflow can also be started manually from the repository's Actions tab. Scheduled runs can be delayed by GitHub; check the Actions run history for actual execution status.
+
+The first publication of the website requires the one-time Pages setting above. Until then, daily research collection and repository archiving can continue independently.
