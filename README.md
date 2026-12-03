@@ -1,5 +1,27 @@
 # CANCER Research Atlas
 
+An evidence-first research discovery platform connecting cancer biology, published studies and clinical-trial records.
+
+<p align="center">
+<a href="https://github.com/artclass11/CANCER/archive/refs/heads/main.zip"><img alt="Download Source ZIP" src="https://img.shields.io/badge/Download-Source%20ZIP-1F6FEB?style=for-the-badge"></a>
+<a href="https://github.com/artclass11/CANCER#quick-start"><img alt="Open Quick Start & API" src="https://img.shields.io/badge/Open-Quick%20Start%20%26%20API-0F766E?style=for-the-badge"></a>
+<a href="https://github.com/artclass11/CANCER/tree/main/research"><img alt="Open Research Documentation" src="https://img.shields.io/badge/Open-Research%20Documentation-4B5563?style=for-the-badge"></a>
+<a href="https://www.instagram.com/amormagics/"><img alt="Contact Instagram" src="https://img.shields.io/badge/Contact-Instagram-C13584?style=for-the-badge"></a>
+</p>
+
+**Status:** Early research tool only. It does not diagnose, prevent or treat cancer, provide patient-specific medical advice or recommend therapies.
+
+The source ZIP contains project files, not a prebuilt installer. Local API addresses shown in the documentation become available only after the service is installed and started.
+
+**Interested in acquiring, licensing or partnering on this project?** [Contact @amormagics on Instagram](https://www.instagram.com/amormagics/).
+
+## Project documentation
+
+<details>
+<summary>Open full setup instructions, technical documentation and project details</summary>
+
+# CANCER Research Atlas
+
 **An open-source, evidence-first platform to accelerate cancer research and improve access to research information.**
 
 > **Mission:** Help researchers connect cancer biology, published evidence, clinical trials and future therapeutic hypotheses so that more effective treatments can be discovered and rigorously tested.
@@ -144,3 +166,6 @@ The repository is public, so the website and its content are public. Do not add 
 GitHub Actions runs the research collector every day at **06:00 UTC** (08:00 in Bucharest during standard time, 09:00 during summer time). It collects new PubMed records and recently updated ClinicalTrials.gov records, writes a dated research digest, and refreshes the website feed. The workflow can also be started manually from the repository's Actions tab. Scheduled runs can be delayed by GitHub; check the Actions run history for actual execution status.
 
 The first publication of the website requires the one-time Pages setting above. Until then, daily research collection and repository archiving can continue independently.
+
+
+</details>
