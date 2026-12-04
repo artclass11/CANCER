@@ -3,8 +3,9 @@
 - [Historical timeline: ancient records to modern oncology](HISTORY.md)
 - [AI and technology research map](AI_RESEARCH_MAP.md)
 - [Daily research collector and archive](daily/README.md)
-- [Dated scientific syntheses](insights/2026-12-03.md) — 3 Dec: CRYSTAL-SIX interim data, GLP-1RA survivorship evidence and a new CAR-T trial registration
-- [Previous synthesis](insights/2026-12-02.md) — 2 Dec: pathology-to-genomics reproducibility, AI toxicity documentation and other evidence updates
+- [Dated scientific syntheses](insights/2026-12-04.md) — 4 Dec: FDA accelerated approval for PCNSL, blinded PRESERVE-003 interim update and PRAISE-U prostate-screening implementation report
+- [Previous synthesis](insights/2026-12-03.md) — 3 Dec: CRYSTAL-SIX interim data, GLP-1RA survivorship evidence and a new CAR-T trial registration
+- [Earlier synthesis](insights/2026-12-02.md) — 2 Dec: pathology-to-genomics reproducibility, AI toxicity documentation and other evidence updates
 - [Research ethics and clinical safety](../RESEARCH_ETHICS.md)
 - [Contributing research standards](../CONTRIBUTING.md)
 
