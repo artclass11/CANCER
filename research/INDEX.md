@@ -1,5 +1,6 @@
 # Research index
 
+- [Dated scientific synthesis](insights/2026-12-06.md) — 6 Dec: ten-year ECTOP-2002 randomized surgical comparison and detailed AZUR-1 response-assessment maturity/denominator clarification
 - [Dated scientific synthesis](insights/2026-12-05.md) — 5 Dec: NCI patient-derived model resource, intercellular dTMP transfer, context-dependent EphB4 biology and preclinical CDK12/mTOR targeting
 
 - [Historical timeline: ancient records to modern oncology](HISTORY.md)
