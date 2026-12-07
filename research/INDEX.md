@@ -1,5 +1,7 @@
 # Research index
 
+- [Dated scientific synthesis](insights/2026-12-07.md) — 7 Dec: external validation of lung-cancer blood-marker and pulmonary-nodule risk models; limits of retrospective AI decision simulations
+
 - [Dated scientific synthesis](insights/2026-12-06.md) — 6 Dec: ten-year ECTOP-2002 randomized surgical comparison and detailed AZUR-1 response-assessment maturity/denominator clarification
 - [Dated scientific synthesis](insights/2026-12-05.md) — 5 Dec: NCI patient-derived model resource, intercellular dTMP transfer, context-dependent EphB4 biology and preclinical CDK12/mTOR targeting
 
