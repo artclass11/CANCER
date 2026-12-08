@@ -1,5 +1,7 @@
 # Research index
 
+- [Dated scientific synthesis](insights/2026-12-08.md) — 8 Dec: GeMSort liquid-biopsy germline/somatic variant sorting, phase Ib NK-cell therapy for colorectal molecular residual disease (primary endpoint not met), retrospective cadonilimab cervical-cancer cohort, radiation-latency review and postoperative HNSCC biomarkers
+
 - [Dated scientific synthesis](insights/2026-12-07.md) — 7 Dec: external validation of lung-cancer blood-marker and pulmonary-nodule risk models; limits of retrospective AI decision simulations
 
 - [Dated scientific synthesis](insights/2026-12-06.md) — 6 Dec: ten-year ECTOP-2002 randomized surgical comparison and detailed AZUR-1 response-assessment maturity/denominator clarification
@@ -14,4 +16,4 @@
 - [Research ethics and clinical safety](../RESEARCH_ETHICS.md)
 - [Contributing research standards](../CONTRIBUTING.md)
 
-Daily reports are generated under `daily/YYYY-MM-DD.md`. These reports are automated source-index snapshots, not systematic reviews. Always open the original paper or registry record before interpreting a finding.
+Daily reports are generated under daily/YYYY-MM-DD.md. These reports are automated source-index snapshots, not systematic reviews. Always open the original paper or registry record before interpreting a finding.
