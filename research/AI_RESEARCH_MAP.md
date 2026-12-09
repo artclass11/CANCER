@@ -143,3 +143,15 @@ A 2026 review of 202 oncology AI publications describes an evidence gradient: so
 - [Pathology foundation model review (2026)](https://www.sciencedirect.com/science/article/pii/S3117347026001082)
 - [NCI Genomic Data Commons API and data access](https://gdc.cancer.gov/developers/gdc-application-programming-interface-api)
 - [WHO Global Status Report on Cancer 2026](https://www.who.int/publications/i/item/9789240123977)
+
+
+## Recent concrete example: spatial mechanics plus molecular maps (December 2026)
+
+The SAM-T study combines atomic-force-microscopy measurements of local tissue stiffness with histology, spatial transcriptomics and single-nucleus RNA sequencing from the same human tumour specimens. It reports associations between stiffer tumour regions and mechanosensitive malignant-cell programmes, with tumour- and cell-type-specific responses in stromal and immune compartments.
+
+- **Source:** Luthria et al., *Cancer Research*, published 8 December 2026; [PMID 43152757](https://pubmed.ncbi.nlm.nih.gov/43152757/); [DOI 10.1158/0008-5472.CAN-25-1550](https://doi.org/10.1158/0008-5472.CAN-25-1550).
+- **Research value:** illustrates how physical tissue measurements can be aligned with spatial and single-cell molecular states to investigate tumour ecosystems.
+- **Evidence boundary:** human-tissue spatial associations do not prove that stiffness causes the observed cell states, and do not establish clinical benefit from mechanically targeted interventions.
+- **Reproducibility priorities:** specimen provenance, spatial co-registration error, tissue handling, stiffness calibration, platform/batch effects, cell annotation, independent tumour-site replication and availability of raw data/code.
+
+This is a research-method example, not a validated clinical biomarker or treatment-selection tool.
