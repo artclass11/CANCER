@@ -155,3 +155,17 @@ The SAM-T study combines atomic-force-microscopy measurements of local tissue st
 - **Reproducibility priorities:** specimen provenance, spatial co-registration error, tissue handling, stiffness calibration, platform/batch effects, cell annotation, independent tumour-site replication and availability of raw data/code.
 
 This is a research-method example, not a validated clinical biomarker or treatment-selection tool.
+
+## Recent concrete example: locked multimodal AI analyses of randomized breast-cancer trials (December 2026)
+
+At SABCS 2026, conference abstracts GS1-1 and GS1-2 reported analyses of Ataraxis Breast CTX, a model combining H&E whole-slide pathology images with clinical variables to estimate prognosis and chemotherapy benefit.
+
+- **TAILORx analysis (GS1-1):** the model was locked before analysis and not retrained or recalibrated. The analysis included 6,735 participants with digitized slides and clinical data, including 4,515 with intermediate Oncotype DX scores. A treatment-by-model interaction for chemotherapy benefit was reported in this randomized subgroup (P=0.001). This is a retrospective reanalysis of a randomized trial dataset, not a prospective model-guided treatment study.
+- **SWOG-8814 analysis (GS1-2):** blinded external validation used digitized slides from 677 of 1,477 participants in a randomized trial. The prognostic score showed a five-year time-dependent AUC of 0.70. The exploratory treatment-by-benefit interaction was suggestive but did not meet conventional statistical significance (P=0.053); the high-benefit subgroup estimate also had a confidence interval crossing no effect.
+- **Source:** [SABCS General Session 1 abstracts, 9 December 2026](https://sabcs.org/events/2026/general-session-1-2/).
+- **Conflict / provenance:** several authors are affiliated with Ataraxis AI, the model developer. Treat this as a material commercial interest and assess the complete disclosures.
+- **Evidence boundary:** prognostic discrimination is not the same as predicting differential treatment benefit. Retrospective trial-dataset analyses do not demonstrate that AI-guided decisions improve outcomes, reduce toxicity or generalise to current populations. Slide availability in SWOG-8814 was incomplete, so selection and representativeness require scrutiny.
+- **Reproducibility priorities:** obtain full abstract/poster and any peer-reviewed report; verify locked-model timing, patient-level split discipline, tissue availability, prespecified thresholds, calibration, treatment interaction estimates and confidence intervals. Require independent replication and prospective impact evaluation before any clinical-utility claim.
+
+This is a research example only. CANCER must not use such models to recommend treatment or make individual patient decisions.
+
