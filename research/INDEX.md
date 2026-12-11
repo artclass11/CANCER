@@ -1,3 +1,4 @@
+- [Dated scientific synthesis](insights/2026-12-11.md) — 11 Dec: FDA phase 3-supported teclistamab and talquetamab myeloma indication updates; long-term ILC/IDC mortality patterns; glycemic trajectories and pancreatic-cancer associations; five-year mammographic-density response after low-dose tamoxifen.
 # Research index
 
 - [Dated scientific synthesis](insights/2026-12-10.md) — 10 Dec: RIBOLARIS response-adapted molecular strategy in high-risk HR+/HER2− early breast cancer (DMFS pending); randomized phase 3 OptiTROP-Breast03 sac-TMT results in defined advanced TNBC population; SABCS locked-model AI analyses of TAILORx and SWOG-8814 with different strengths of treatment-benefit evidence
