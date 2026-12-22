@@ -1,1530 +1,3099 @@
 {
   "counts": {
-    "changed_trials_collected": 0,
-    "clinicaltrials_matching_records": 312,
+    "changed_trials_collected": 100,
+    "clinicaltrials_matching_records": 580,
     "new_publications_collected": 100,
-    "pubmed_matching_records": 1007
+    "pubmed_matching_records": 1055
   },
-  "generated_at_utc": "2026-12-21T13:58:49+00:00",
+  "generated_at_utc": "2026-12-22T13:20:27+00:00",
   "notice": "Automated public-record discovery only. It does not assess efficacy, make treatment recommendations or determine trial eligibility.",
   "publications": [
     {
       "authors": [
-        "Heier L",
-        "Heuser C",
-        "Weiß J",
-        "Brock-Midding E",
-        "Nakata H",
-        "Horbach-Bremen R"
+        "Aliaga B",
+        "Pancaldi V"
       ],
-      "doi": "10.1017/S1478951526104623",
-      "journal": "Palliative & supportive care",
-      "pmid": "43219831",
-      "publication_date": "2026 Dec 21",
-      "title": "Emotional burden on families affected by parental cancer: The healthy parent perspective.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219831/"
+      "doi": "10.1042/EBC20260071",
+      "journal": "Essays in biochemistry",
+      "pmid": "43225987",
+      "publication_date": "2026 Dec 22",
+      "title": "Ageing and cancer: a multi-level systems perspective.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225987/"
     },
     {
       "authors": [
-        "Hoang MTQ",
-        "Aw DKL",
-        "Lee PJ",
-        "Carne M",
-        "Karunaratne S",
-        "Solomon MJ"
+        "Osto M",
+        "Parchet J",
+        "Zbinden A",
+        "Varol A",
+        "Appelt B"
       ],
-      "doi": "10.1111/codi.70704",
-      "journal": "Colorectal disease : the official journal of the Association of Coloproctology of Great Britain and Ireland",
-      "pmid": "43219822",
-      "publication_date": "2026 Dec",
-      "title": "Redefining R0: Margin Requirements and Prognosis of Signet-Ring Cell Carcinoma in Pelvic Exenteration.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219822/"
+      "doi": "10.1177/00236772261501224",
+      "journal": "Laboratory animals",
+      "pmid": "43225984",
+      "publication_date": "2026 Oct",
+      "title": "Standardizing welfare evaluation in murine tumor models: a practical classification tool informed by a Swiss survey.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225984/"
     },
     {
       "authors": [
-        "Randhawa R",
-        "Mathur A",
-        "Randhawa A",
-        "R J"
+        "Brunsdon P",
+        "Menon R",
+        "Parikh A"
       ],
-      "doi": "10.1017/S1478951526104520",
-      "journal": "Palliative & supportive care",
-      "pmid": "43219805",
-      "publication_date": "2026 Dec 21",
-      "title": "Beyond weight loss: Discordance between nutritional decline, inflammation, symptoms, and quality of life in cancer cachexia.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219805/"
-    },
-    {
-      "authors": [
-        "He JT",
-        "Xiao W",
-        "Wang YN",
-        "Wang XY",
-        "Xu HL",
-        "Xie H"
-      ],
-      "doi": "10.1002/cam4.72599",
-      "journal": "Cancer medicine",
-      "pmid": "43219786",
-      "publication_date": "2026 Dec",
-      "title": "Proteomics and Single-Cell RNA Sequencing Reveal the Antitumor Mechanisms of Artesunate and Trametinib Combination Therapy in the KRAS-Mutant Lung Cancer Microenvironment.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219786/"
-    },
-    {
-      "authors": [
-        "Chi X",
-        "Luo N",
-        "Jin W",
-        "Li Y",
-        "Shi M",
-        "Zhang X"
-      ],
-      "doi": "10.1016/j.ajps.2026.101229",
-      "journal": "Asian journal of pharmaceutical sciences",
-      "pmid": "43219778",
-      "publication_date": "2026 Dec",
-      "title": "Sequential-releasing nanoparticles for PD-L1+ efflux extracellular vesicle blocking-primed chemo-immunotherapy against triple-negative breast cancer.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219778/"
-    },
-    {
-      "authors": [
-        "Demma BD",
-        "Eyler AA",
-        "Johnson KJ"
-      ],
-      "doi": "10.1016/j.focus.2026.100555",
-      "journal": "AJPM focus",
-      "pmid": "43219770",
-      "publication_date": "2027 Feb",
-      "title": "Trends in Physical Activity by Cancer History in a Nationally Representative Sample of U.S. Adults.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219770/"
-    },
-    {
-      "authors": [
-        "Laskar SG",
-        "Kumar A",
-        "Fidarova E",
-        "Wakatsuki M",
-        "Malhotra R",
-        "Toor R"
-      ],
-      "doi": "10.1016/j.lansea.2026.100891",
-      "journal": "The Lancet regional health. Southeast Asia",
-      "pmid": "43219749",
+      "doi": "10.1111/cts.70810",
+      "journal": "Clinical and translational science",
+      "pmid": "43225970",
       "publication_date": "2027 Jan",
-      "title": "Strengthening palliative radiotherapy in the Asia-Pacific: a regional cooperative agreement patterns-of-care survey.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219749/"
+      "title": "Clinical Pharmacology of the Antibody-Drug Conjugate Telisotuzumab Vedotin in Patients With c-Met Protein Overexpressing Non-Small Cell Lung Cancer and Other Advanced Solid Tumors.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225970/"
     },
     {
       "authors": [
-        "Vandamme C",
-        "Cremades S",
-        "Testelin S",
-        "Lelorain S"
+        "Guntupalli R",
+        "Ravisankar P",
+        "Konidala SK"
       ],
-      "doi": "10.1016/j.ijchp.2026.100748",
-      "journal": "International journal of clinical and health psychology : IJCHP",
-      "pmid": "43219738",
-      "publication_date": "2026 Oct-Dec",
-      "title": "Self-continuity in head and neck cancer survivors: Associations with depression and an exploratory analysis of gender.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219738/"
+      "doi": "10.1080/17576180.2026.2782467",
+      "journal": "Bioanalysis",
+      "pmid": "43225967",
+      "publication_date": "2026 Dec 22",
+      "title": "Modified QuEChERS based LC-MS/MS method for simultaneous quantification of Avutometinib and Defactinib in rat plasma and its application to pharmacokinetic studies.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225967/"
     },
     {
       "authors": [
-        "Roy O",
-        "Ashrafi MA",
-        "Siddhanta A"
+        "Lu Y",
+        "Zhang Q",
+        "Yu Y",
+        "Zhang X",
+        "Cheng G",
+        "Zhang J"
       ],
-      "doi": "10.1016/j.bbrep.2026.102935",
-      "journal": "Biochemistry and biophysics reports",
-      "pmid": "43219735",
-      "publication_date": "2027 Mar",
-      "title": "A non-canonical association of DNase I resistant PCNA in chemotherapy-induced DNA double-strand break.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219735/"
+      "doi": "10.1080/07357907.2026.2778758",
+      "journal": "Cancer investigation",
+      "pmid": "43225950",
+      "publication_date": "2026 Dec 22",
+      "title": "CMTM6 Promotes Pancreatic Cancer Metastasis via PI3K/AKT Pathway in SEMA7A K11-Linked Ubiquitination Dependent Manner.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225950/"
     },
     {
       "authors": [
-        "Kong Y",
-        "Chen J",
-        "Li L",
-        "Ren Y",
-        "Lu H"
+        "Chen A",
+        "O'Neill J"
       ],
-      "doi": "10.1016/j.isci.2026.118477",
-      "journal": "iScience",
-      "pmid": "43219712",
-      "publication_date": "2027 Jan 18",
-      "title": "Cross-cancer drug sensitivity prediction in patient-derived organoids via multi-modal deep learning.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219712/"
+      "doi": "10.1177/10519815261516447",
+      "journal": "Work (Reading, Mass.)",
+      "pmid": "43225937",
+      "publication_date": "2026 Dec 22",
+      "title": "Predictors of employment status among working-age US cancer survivors.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225937/"
     },
     {
       "authors": [
-        "Cassotta M",
-        "Gurusamy K",
-        "Heavey S",
-        "Mannone M",
-        "Velliou E",
-        "Giampieri F"
+        "Lei L",
+        "Fang N",
+        "Zeng Z",
+        "Huang G",
+        "Zheng L",
+        "Yao L"
       ],
-      "doi": "10.1016/j.namjnl.2026.100162",
-      "journal": "NAM journal",
-      "pmid": "43219710",
+      "doi": "10.1177/00469580261518080",
+      "journal": "Inquiry : a journal of medical care organization, provision and financing",
+      "pmid": "43225933",
+      "publication_date": "2026 Jan-Dec",
+      "title": "Higher Cumulative Social Determinants of Health Burden Is Associated with Helicobacter pylori Seropositivity: A Cross-Sectional NHANES Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225933/"
+    },
+    {
+      "authors": [
+        "Wren GH",
+        "Williams EA",
+        "Robb KA",
+        "Greenwood DC",
+        "Conner M",
+        "O'Connor DB"
+      ],
+      "doi": "10.1080/21642850.2026.2776963",
+      "journal": "Health psychology and behavioral medicine",
+      "pmid": "43225905",
       "publication_date": "2026",
-      "title": "Towards an integrated human-centred paradigm in cancer drug discovery and prevention research: the need to develop a dynamic, interdisciplinary workforce.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219710/"
+      "title": "Developing a combined motivation and planning intervention to increase uptake of colorectal cancer screening: a mixed‑methods, sequential intervention development study in the United Kingdom (UK).",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225905/"
     },
     {
       "authors": [
-        "Payne G",
-        "Roy M",
-        "Schlumbrecht M",
-        "Deo S",
-        "Yang YP",
-        "Daunert S"
+        "Alsubaie HS"
       ],
-      "doi": "10.1016/j.omton.2026.201412",
-      "journal": "Molecular therapy. Oncology",
-      "pmid": "43219707",
-      "publication_date": "2027 Mar 18",
-      "title": "Exosome-mediated delivery of microRNA-7 reduces EGFR expression and enhances cisplatin response in cervical cancer.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219707/"
+      "doi": "10.7759/cureus.120052",
+      "journal": "Cureus",
+      "pmid": "43225873",
+      "publication_date": "2026 Nov",
+      "title": "Anorectal Squamous Cell Carcinoma Treated With Chemoradiotherapy Followed by Abdominoperineal Resection: A Case Report and Literature Review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225873/"
     },
     {
       "authors": [
-        "Zhou Z",
-        "Jiang L",
-        "Yao K",
-        "Li X",
-        "Chen W",
-        "Shi Y"
+        "Alahmadi HO",
+        "Alfaraj LA",
+        "Alkraidis YS",
+        "Musawa IN",
+        "Alsurahi M",
+        "Almaktoum SA"
       ],
-      "doi": "10.1016/j.isci.2026.118483",
-      "journal": "iScience",
-      "pmid": "43219698",
-      "publication_date": "2027 Jan 18",
-      "title": "Randomized trial of adjuvant intra-arterial chemotherapy versus observation after cystectomy for stage III bladder cancer.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219698/"
+      "doi": "10.7759/cureus.120023",
+      "journal": "Cureus",
+      "pmid": "43225859",
+      "publication_date": "2026 Nov",
+      "title": "Uniportal Robotic-Assisted Versus Uniportal Video-Assisted Thoracoscopic Surgery for Anatomic Pulmonary Resection: A Systematic Review and Meta-Analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225859/"
     },
     {
       "authors": [
-        "Dai X",
-        "Qiao Y"
+        "Radhakrishnan N",
+        "Kumar A",
+        "Caniza M"
       ],
-      "doi": "10.1016/j.mbm.2026.100229",
-      "journal": "Mechanobiology in medicine",
-      "pmid": "43219697",
+      "doi": "10.7759/cureus.120025",
+      "journal": "Cureus",
+      "pmid": "43225854",
+      "publication_date": "2026 Nov",
+      "title": "Tuberculosis and Childhood Cancer in Asia: Physician Perspectives on Diagnostic Delay and Treatment Interference.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225854/"
+    },
+    {
+      "authors": [
+        "Chakos K",
+        "McLeod A",
+        "Alstead M",
+        "Lima N",
+        "Bryner A",
+        "Perez JS"
+      ],
+      "doi": "10.1080/28322134.2026.2716443",
+      "journal": "Preventive oncology & epidemiology",
+      "pmid": "43225834",
+      "publication_date": "2026",
+      "title": "Time Restricted Eating (TRE) during chemotherapy for breast cancer: A feasibility and acceptability study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225834/"
+    },
+    {
+      "authors": [
+        "Scheurer ME",
+        "Basen-Engquist KM",
+        "Nichols HB",
+        "Banegas MP",
+        "Kirchhoff AC",
+        "Braithwaite D"
+      ],
+      "doi": "10.1080/28322134.2026.2755167",
+      "journal": "Preventive oncology & epidemiology",
+      "pmid": "43225809",
+      "publication_date": "2026",
+      "title": "Fifty years of the American Society of Preventive Oncology: A historical perspective of progress in cancer prevention and control and future directions for the society.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225809/"
+    },
+    {
+      "authors": [
+        "García Ramos AF",
+        "Quintana Ospina JH",
+        "Berrocal C",
+        "Serna Paz EJ",
+        "Buitrago Gómez N",
+        "Urbano Bonilla MA"
+      ],
+      "doi": "10.7759/cureus.120046",
+      "journal": "Cureus",
+      "pmid": "43225783",
+      "publication_date": "2026 Nov",
+      "title": "Safety and Tolerability of Lenvatinib in Advanced Non-medullary Thyroid Carcinoma: A Multicenter Retrospective Cohort Study From Southwestern Colombia.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225783/"
+    },
+    {
+      "authors": [
+        "Peracchi F",
+        "Xie H",
+        "Sekhon MK",
+        "Munoz J",
+        "Briggs M",
+        "Chalal C"
+      ],
+      "doi": "10.1093/ofid/ofag759",
+      "journal": "Open forum infectious diseases",
+      "pmid": "43225763",
       "publication_date": "2026 Dec",
-      "title": "CRISPR-based programmable mechanobiology: Reading force at a specific locus, modulating mechanical memory, and screening mechanotypes.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219697/"
+      "title": "Low T-cell Responses to Phytohemagglutinin Are Associated With Increased Viral Infection Risk Early After CAR-T-cell Therapy.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225763/"
     },
     {
       "authors": [
-        "Velliou EG"
+        "Vielba-Trillo A",
+        "Sardanyés J",
+        "Alarcón T"
       ],
-      "doi": "10.1016/j.bbiosy.2026.100158",
-      "journal": "Biomaterials and biosystems",
-      "pmid": "43219687",
-      "publication_date": "2026 Dec",
-      "title": "Architectural control in human pancreatic cancer models: A necessary yet underexplored building block.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219687/"
+      "doi": "10.1093/ve/veag072",
+      "journal": "Virus evolution",
+      "pmid": "43225761",
+      "publication_date": "2026",
+      "title": "Asymmetric drug effects drive near-extinction cancer cell oscillations in transgenic oncolytic virotherapy: a modelling study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225761/"
     },
     {
       "authors": [
-        "Heyman S",
-        "Wahlström E",
-        "Sand J",
-        "Li Y",
-        "Götstedt J"
+        "B M T",
+        "S L M",
+        "Kalidass B",
+        "Muthukaliannan GK"
       ],
-      "doi": "10.1016/j.jbo.2026.100821",
-      "journal": "Journal of bone oncology",
-      "pmid": "43219664",
-      "publication_date": "2027 Feb",
-      "title": "Assessing risk of osteoporosis in breast cancer patients using computed tomography from radiotherapy planning.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219664/"
+      "doi": "10.1039/d6ra09333g",
+      "journal": "RSC advances",
+      "pmid": "43225754",
+      "publication_date": "2026 Dec 21",
+      "title": "Development of 5-acetyl thiazoles as potential anticancer agents through modulation of inflammatory pathways.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225754/"
+    },
+    {
+      "authors": [
+        "Spinou A",
+        "Dowsett K",
+        "Chu E",
+        "Taylor W",
+        "Lee AL",
+        "Theodorou V"
+      ],
+      "doi": "10.1183/23120541.00045-2025",
+      "journal": "ERJ open research",
+      "pmid": "43225729",
+      "publication_date": "2026 Nov",
+      "title": "Unpacking the role of laughter in respiratory health: a systematic review of laughter-based interventions in adults with chronic respiratory diseases.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225729/"
+    },
+    {
+      "authors": [
+        "Rivero K",
+        "Figueroa A",
+        "Chung S"
+      ],
+      "doi": "10.7759/cureus.120042",
+      "journal": "Cureus",
+      "pmid": "43225727",
+      "publication_date": "2026 Nov",
+      "title": "Nipple-Areola Complex Reconstruction Without Breast Mound Reconstruction: Local Mushroom-Cap Flap With Full-Thickness Abdominal Skin Graft.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225727/"
+    },
+    {
+      "authors": [
+        "Ruano-Ravina A",
+        "Candal-Pedreira C",
+        "Provencio M",
+        "Martín-Gisbert L"
+      ],
+      "doi": "10.1183/23120541.01358-2026",
+      "journal": "ERJ open research",
+      "pmid": "43225719",
+      "publication_date": "2026 Nov",
+      "title": "The need to increase the uptake of lung cancer screening: some approaches to improve it.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225719/"
     },
     {
       "authors": [
         "Wang J",
-        "Qi R",
-        "Chang T",
+        "Jackson JC",
+        "Garza A",
+        "Nalla S",
+        "Ninnemann TA",
         "Zhang Y"
       ],
-      "doi": "10.1016/j.engmic.2026.100311",
-      "journal": "Engineering microbiology",
-      "pmid": "43219647",
-      "publication_date": "2027 Mar",
-      "title": "Mapping engineered-bacteria research identifies drug delivery and cancer therapy as emerging translational frontiers.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219647/"
-    },
-    {
-      "authors": [
-        "Sarveswaran G",
-        "Ramamoorthy T",
-        "Sathishkumar K",
-        "Alam N",
-        "T Sannappa S",
-        "Sankarapillai J"
-      ],
-      "doi": "10.1016/j.lansea.2026.100899",
-      "journal": "The Lancet regional health. Southeast Asia",
-      "pmid": "43219634",
-      "publication_date": "2027 Jan",
-      "title": "Clinical profile of uncommon histological subtypes of breast cancer in India: findings from hospital-based cancer registries, 2020-2024.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219634/"
-    },
-    {
-      "authors": [
-        "Gibbons J",
-        "Tran J"
-      ],
-      "doi": "10.1016/j.radcr.2026.11.086",
-      "journal": "Radiology case reports",
-      "pmid": "43219633",
-      "publication_date": "2027 Mar",
-      "title": "A case of metaplastic breast carcinoma with osteosarcomatous differentiation.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219633/"
-    },
-    {
-      "authors": [
-        "Mehta Y",
-        "Shukla S",
-        "Acharya S",
-        "Vagha S"
-      ],
-      "doi": "10.1016/j.jpi.2026.100771",
-      "journal": "Journal of pathology informatics",
-      "pmid": "43219624",
-      "publication_date": "2027 Jan",
-      "title": "Artificial intelligence in computational pathology: Clinical applications, evidence for translation, and governance challenges.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219624/"
-    },
-    {
-      "authors": [
-        "Wu Z",
-        "Zhang C",
-        "Ai J",
-        "Liu F",
-        "Deng R",
-        "Lv J"
-      ],
-      "doi": "10.1016/j.gendis.2025.101998",
-      "journal": "Genes & diseases",
-      "pmid": "43219583",
-      "publication_date": "2027 Apr",
-      "title": "SNCA inhibits breast cancer progression through TP53AIP1-p53-mediated mitochondrial apoptosis and suppression of cancer stemness.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219583/"
-    },
-    {
-      "authors": [
-        "Yang J",
-        "Zhu WZ",
-        "Xiong XY",
-        "Wei Q",
-        "Xu H",
-        "Yang L"
-      ],
-      "doi": "10.1016/j.mmr.2026.100091",
-      "journal": "Military Medical Research",
-      "pmid": "43219582",
-      "publication_date": "2026",
-      "title": "Targeting mechanical signals in cancer metabolism: from molecular mechanisms to therapeutic implications.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219582/"
-    },
-    {
-      "authors": [
-        "Zhang Y",
-        "Zhu L",
-        "Yang Y",
-        "Yang M",
-        "Liu B",
-        "Chen X"
-      ],
-      "doi": "10.1016/j.ajps.2026.101227",
-      "journal": "Asian journal of pharmaceutical sciences",
-      "pmid": "43219574",
+      "doi": "10.1093/jamiaopen/ooag234",
+      "journal": "JAMIA open",
+      "pmid": "43225702",
       "publication_date": "2026 Dec",
-      "title": "Surface modification strategies for cell membrane‑coating formulations: Preparation, functional tuning and therapeutic applications.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219574/"
+      "title": "Developing an OMOP-standardized prostate cancer database and improving data quality using natural language processing and prostate-specific antigen-based algorithms.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225702/"
     },
     {
       "authors": [
-        "Vacarasu A",
-        "Zamfir M",
-        "Bondoc I",
-        "Mardare M",
-        "Puscasu A",
-        "Serbanescu L"
+        "Kostara K",
+        "Wang H",
+        "Bernardino T",
+        "Wolf V",
+        "Brahmbhatt R"
       ],
-      "doi": "10.7759/cureus.119983",
+      "doi": "10.7759/cureus.120038",
       "journal": "Cureus",
-      "pmid": "43219564",
+      "pmid": "43225693",
       "publication_date": "2026 Nov",
-      "title": "Preoperative Inflammatory-Anemic Phenotype and Adverse Oncologic Features in Colorectal Cancer.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219564/"
+      "title": "Low-Grade Appendiceal Mucinous Neoplasm Presenting as Acute Appendicitis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225693/"
     },
     {
       "authors": [
-        "Singh S",
-        "Kumar V",
-        "Nautiyal V",
-        "Vijayant V",
-        "Nadia S",
-        "Dobhal R"
+        "Bahadorzadeh M",
+        "Banimostafavi ES",
+        "Ghoddoosi M",
+        "Fakhar M"
       ],
-      "doi": "10.7759/cureus.120004",
-      "journal": "Cureus",
-      "pmid": "43219553",
-      "publication_date": "2026 Nov",
-      "title": "Volumetric and Dosimetric Changes in Patients With Carcinoma of the Oropharynx Undergoing Chemoradiotherapy by Image-Guided Radiotherapy Technique.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219553/"
-    },
-    {
-      "authors": [
-        "Kang Y",
-        "Yuan S",
-        "Zhu L",
-        "Yang J",
-        "Lin Y",
-        "Wei P"
-      ],
-      "doi": "10.2147/IJN.S657618",
-      "journal": "International journal of nanomedicine",
-      "pmid": "43219540",
+      "doi": "10.2147/IMCRJ.S654361",
+      "journal": "International medical case reports journal",
+      "pmid": "43225681",
       "publication_date": "2026",
-      "title": "Recent Advances and Applications of Tailored Liposomes in Cancer Therapy.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219540/"
+      "title": "Dermatofibrosarcoma Protuberans of the Breast: A Rare Case Report and Literature Review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225681/"
     },
     {
       "authors": [
-        "Smith JG",
-        "Lyon AI",
-        "Konstantinou K",
-        "Linnér E",
-        "Martinsson A",
-        "Bollano E"
+        "Farah AA",
+        "Osman FJ",
+        "Hassan SM",
+        "Mohamed MA",
+        "Dirir SA",
+        "Jama MA"
       ],
-      "doi": "10.1016/j.lanepe.2026.101967",
-      "journal": "The Lancet regional health. Europe",
-      "pmid": "43219528",
-      "publication_date": "2027 Mar",
-      "title": "Lifetime risk and life-years lost for cardiovascular diseases in Sweden: a nationwide registry-based study.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219528/"
+      "doi": "10.2147/IMCRJ.S662122",
+      "journal": "International medical case reports journal",
+      "pmid": "43225678",
+      "publication_date": "2026",
+      "title": "Bilateral Mature Cystic Teratoma Presenting as Acute Right Iliac Fossa Pain Managed by Laparoscopic Ovarian-Sparing Cystectomy: A Case Report from Somalia.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225678/"
     },
     {
       "authors": [
-        "Abainou L",
-        "Bellaoui M",
-        "Sas MA",
-        "Halouache A",
-        "Tbouda M"
+        "Hameed AH",
+        "Sulaiman GM",
+        "Jabir MS",
+        "Mohammed HA"
       ],
-      "doi": "10.7759/cureus.120010",
-      "journal": "Cureus",
-      "pmid": "43219524",
-      "publication_date": "2026 Nov",
-      "title": "High-Grade Medullary Thyroid Carcinoma With Tuberculous Cervical Lymphadenitis: A Diagnostic Challenge During Postoperative Surveillance.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219524/"
+      "doi": "10.2147/IJN.S661355",
+      "journal": "International journal of nanomedicine",
+      "pmid": "43225664",
+      "publication_date": "2026",
+      "title": "Mesoporous Silica Nanoparticles for Addressing Methotrexate Resistance in Cancer: Current Insights and Future Directions-A Review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225664/"
     },
     {
       "authors": [
-        "Zheng M",
-        "Liu D",
-        "Liu L",
-        "Gao L",
+        "Kishigami Y",
+        "Goto A",
+        "Iwai T",
+        "Yoshimura M",
+        "Mizowaki T",
+        "Nakamura M"
+      ],
+      "doi": "10.1016/j.phro.2026.101148",
+      "journal": "Physics and imaging in radiation oncology",
+      "pmid": "43225659",
+      "publication_date": "2027 Jan",
+      "title": "Dosimetric impact of interfractional anatomical variations in pancreatic radiotherapy assessed using contour-based auto-matching.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225659/"
+    },
+    {
+      "authors": [
+        "Thapa R",
+        "Fuloria NK",
+        "Bhat AA",
+        "Varghese N",
+        "Karunakaran R",
+        "Narain K"
+      ],
+      "doi": "10.2147/IJN.S646170",
+      "journal": "International journal of nanomedicine",
+      "pmid": "43225651",
+      "publication_date": "2026",
+      "title": "Carboxymethyl Chitosan Nanocarriers for Breast Cancer Therapy: Programmable Design, Biointeractions, and Translational Challenges.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225651/"
+    },
+    {
+      "authors": [
+        "Pei Y",
+        "Wang Z",
+        "Yi H",
+        "Zheng X"
+      ],
+      "doi": "10.2147/IJN.S658906",
+      "journal": "International journal of nanomedicine",
+      "pmid": "43225643",
+      "publication_date": "2026",
+      "title": "Anti-MUC16-Functionalized Cu-Based Nanoplatform Potentiates Ultrasound-Triggered Sonodynamic-Chemodynamic Therapy and Cuproptosis to Enhance Antitumor Immunity in Ovarian Cancer.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225643/"
+    },
+    {
+      "authors": [
+        "Zhang M",
+        "Ke X",
+        "Li R",
+        "Zhou J",
+        "Wang Y",
+        "Shi M"
+      ],
+      "doi": "10.2147/PRBM.S656866",
+      "journal": "Psychology research and behavior management",
+      "pmid": "43225623",
+      "publication_date": "2026",
+      "title": "Psychosocial Predictors of Fear of Cancer Recurrence in Chinese Adolescent and Young Adult Cancer Survivors: An Interpretable Machine Learning Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225623/"
+    },
+    {
+      "authors": [
         "Wang C",
-        "Qin C"
+        "Chen J",
+        "Wu X",
+        "Wu Z",
+        "Huang Z",
+        "Feng Z"
       ],
-      "doi": "10.1016/j.gendis.2026.102146",
-      "journal": "Genes & diseases",
-      "pmid": "43219516",
-      "publication_date": "2027 Apr",
-      "title": "Unveiling the pyrimidine metabolism: A key metabolic signature and NT5E as a potential target in esophageal squamous cell carcinoma.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219516/"
+      "doi": "10.3389/fneur.2026.2009806",
+      "journal": "Frontiers in neurology",
+      "pmid": "43225622",
+      "publication_date": "2026",
+      "title": "Adult initialization and region-specific quality assessment for pediatric high-grade glioma segmentation with nnU-Net.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225622/"
     },
     {
       "authors": [
-        "Chrif Morand L",
-        "Bouti K",
-        "Fdil SM",
-        "Saidi I"
+        "Bhupathiraju N",
+        "Kim SJ",
+        "Javed S",
+        "Koyyalagunta D"
       ],
-      "doi": "10.7759/cureus.121455",
-      "journal": "Cureus",
-      "pmid": "43219469",
-      "publication_date": "2026 Dec",
-      "title": "Diagnostic Impact of Endobronchial Ultrasound-Guided Mediastinal Cryobiopsy Versus Needle Aspiration: Results From a Moroccan Cohort.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219469/"
+      "doi": "10.2147/JPR.S613688",
+      "journal": "Journal of pain research",
+      "pmid": "43225619",
+      "publication_date": "2026",
+      "title": "Balancing Compassion and Caution: Retrospective Chart Review of Urine Drug Testing and Opioid Misuse in Cancer Pain Treatment.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225619/"
     },
     {
       "authors": [
-        "Liu R",
+        "Guan S",
+        "Liu Q",
+        "Ye Y",
         "Wang X",
-        "Lu C",
-        "Chen X",
-        "Li X",
-        "He J"
+        "Hou J",
+        "Tong H"
       ],
-      "doi": "10.2147/IJN.S650297",
-      "journal": "International journal of nanomedicine",
-      "pmid": "43219463",
+      "doi": "10.2147/IJWH.S657715",
+      "journal": "International journal of women's health",
+      "pmid": "43225617",
       "publication_date": "2026",
-      "title": "Cancer-Associated Fibroblasts as a Stromal-Immune Hub in Cervical Cancer: From Spatial Heterogeneity to Precision Nanotherapy.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219463/"
+      "title": "Ovarian Cancer Burden in Five East Asian Countries, 1990-2023, with Projections to 2050: An Analysis of the Global Burden of Disease Study 2023.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225617/"
     },
     {
       "authors": [
-        "Koffman B",
-        "Wang X",
-        "Fu Q",
-        "Yuan D",
-        "van Beuge D",
-        "Klein Brand K"
+        "Zeng Y",
+        "Wang R",
+        "Wen F",
+        "Ma W",
+        "Deng L",
+        "Huang C"
       ],
-      "doi": "10.1016/j.bneo.2026.100331",
-      "journal": "Blood neoplasia",
-      "pmid": "43219453",
-      "publication_date": "2027 Jan",
-      "title": "The impact of genetic marker testing on treatment selection and clinical outcomes among patients with chronic lymphocytic leukemia.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219453/"
-    },
-    {
-      "authors": [
-        "Yang Y",
-        "Zhao B",
-        "Chen DR",
-        "Yu K",
-        "Liao LM",
-        "Fang F"
-      ],
-      "doi": "10.1016/j.mmr.2026.100090",
-      "journal": "Military Medical Research",
-      "pmid": "43219436",
+      "doi": "10.2147/BCTT.S651880",
+      "journal": "Breast cancer (Dove Medical Press)",
+      "pmid": "43225604",
       "publication_date": "2026",
-      "title": "Quantity and diversity of plant seed consumption in relation to the risk of overall and cause-specific mortality: evidence from two large prospective cohort studiesPlant seed consumption and mortality.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219436/"
+      "title": "Multimodal and Multiregional Radiomics with Artificial Intelligence in Breast Cancer: A Narrative Review of Clinical Applications, Evidence Maturity and Translational Barriers.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225604/"
     },
     {
       "authors": [
-        "Tan S",
-        "Li Y",
-        "Xu X",
-        "Zi Q",
-        "Panagioti M",
-        "Hao Y"
+        "Valenta Šobot A",
+        "Amidžić J",
+        "Janić M",
+        "Latas N",
+        "Krstić A",
+        "Filipović Tričković J"
       ],
-      "doi": "10.2147/JMDH.S631501",
-      "journal": "Journal of multidisciplinary healthcare",
-      "pmid": "43219432",
+      "doi": "10.3762/bjnano.17.126",
+      "journal": "Beilstein journal of nanotechnology",
+      "pmid": "43225579",
       "publication_date": "2026",
-      "title": "Developing a Structured Perioperative Nutrition Management Programme for Colorectal Cancer Patients Based on the Nutrition Care Process Model: An Evidence-Based Delphi Consensus Study.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219432/"
+      "title": "Quercetin-capped gold nanoparticles reduce quercetin-induced hemotoxicity, cytotoxicity, and genotoxicity in human blood cells: an in vitro biocompatibility study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225579/"
     },
     {
       "authors": [
-        "Le Chevalier F",
-        "Authié P",
-        "Charneau P",
-        "Majlessi L"
+        "Manrique-Hernández EF",
+        "Torres Rosas JD",
+        "Licht-Ardila M",
+        "Rincon Pallares JA",
+        "Villabona Díaz MS",
+        "Aldana Galvis LK"
       ],
-      "doi": "10.2147/ITT.S664398",
-      "journal": "ImmunoTargets and therapy",
-      "pmid": "43219431",
+      "doi": "10.1155/ijbc/2061410",
+      "journal": "International journal of breast cancer",
+      "pmid": "43225577",
       "publication_date": "2026",
-      "title": "Harnessing Lentiviral Vectors for Targeted Immuno-Oncotherapy.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219431/"
+      "title": "Real-World Survival and Progression Outcomes of Breast Cancer by Molecular Subtype in a Specialized Cancer Center.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225577/"
     },
     {
       "authors": [
-        "Saeid EA"
+        "Yu Z",
+        "Liu J",
+        "Du Z",
+        "Wang M",
+        "Shao J",
+        "Fu Q"
       ],
-      "doi": "10.7759/cureus.119970",
+      "doi": "10.1016/j.ijpx.2026.100734",
+      "journal": "International journal of pharmaceutics: X",
+      "pmid": "43225563",
+      "publication_date": "2027 Mar",
+      "title": "Dual-targeted nano delivery systems for triple-negative breast cancer therapy: Current research status and remaining challenges.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225563/"
+    },
+    {
+      "authors": [
+        "Louaguef D",
+        "Godier C",
+        "Emo M",
+        "Vigolo B",
+        "Ferji K",
+        "Mertz D"
+      ],
+      "doi": "10.3762/bjnano.17.123",
+      "journal": "Beilstein journal of nanotechnology",
+      "pmid": "43225558",
+      "publication_date": "2026",
+      "title": "Size-dependent thermoresponsive magnetic core/shell nanoparticles for controlled doxorubicin release and hyperthermia-assisted cancer therapy.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225558/"
+    },
+    {
+      "authors": [
+        "Basílio J",
+        "Figueiredo T",
+        "Rodrigues I",
+        "Costa S",
+        "Lima J",
+        "Cardia J"
+      ],
+      "doi": "10.7759/cureus.120032",
       "journal": "Cureus",
-      "pmid": "43219416",
+      "pmid": "43225548",
       "publication_date": "2026 Nov",
-      "title": "Mammography Utilization and Multilevel Barriers to Breast Cancer Screening Among Underserved Women in the United States: A Narrative Review.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219416/"
+      "title": "Clinical Outcomes of Stereotactic Body Radiotherapy for Early-Stage Small-Cell Lung Cancer: A Single-Center Retrospective Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225548/"
     },
     {
       "authors": [
-        "de Grammont C",
-        "Mendes JP"
+        "Schreuder Goedheijt M",
+        "Assendelft S",
+        "Rosenberg EH",
+        "Sonke GS",
+        "van der Kolk LE",
+        "van Driel WJ"
       ],
-      "doi": "10.7759/cureus.121450",
-      "journal": "Cureus",
-      "pmid": "43219397",
-      "publication_date": "2026 Dec",
-      "title": "Undertreatment of Cancer Pain With a Neuropathic Component: An Integrative Review.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219397/"
-    },
-    {
-      "authors": [
-        "Siwach K",
-        "Chauhan M",
-        "Narwal S",
-        "Kaushik R",
-        "Sharma A",
-        "Rohilla G"
-      ],
-      "doi": "10.1007/s13337-026-00996-4",
-      "journal": "Virusdisease",
-      "pmid": "43219374",
-      "publication_date": "2026 Dec",
-      "title": "HPV genotype diversity and co-infection burden among cervical cancer patients: implications for viral surveillance and vaccine coverage.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219374/"
-    },
-    {
-      "authors": [
-        "Bayona H",
-        "Ramirez Moreno DF"
-      ],
-      "doi": "10.1177/19418744261517434",
-      "journal": "The Neurohospitalist",
-      "pmid": "43219367",
-      "publication_date": "2026 Dec 19",
-      "title": "Stroke and Multivessel Radiation Induced Vasculopathy after Radiation Therapy for Head and Neck Cancer: A Case Report.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219367/"
-    },
-    {
-      "authors": [
-        "Aydoğan A",
-        "Bingöl SA",
-        "Özden Ö"
-      ],
-      "doi": "10.1007/s10616-026-01143-z",
-      "journal": "Cytotechnology",
-      "pmid": "43219359",
+      "doi": "10.1016/j.gore.2026.102268",
+      "journal": "Gynecologic oncology reports",
+      "pmid": "43225531",
       "publication_date": "2027 Feb",
-      "title": "Anticancer potential of Morchella esculenta in colon cancer cell lines with and without KRAS mutations.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219359/"
+      "title": "Impact of Tumor-First BRCA1/2 testing on genetic care in ovarian cancer.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225531/"
     },
     {
       "authors": [
-        "Zhou LP",
-        "Zhang ZY",
-        "Wang S",
-        "Wu W",
-        "Wu H",
-        "Tang HW"
+        "Bell S",
+        "Cook T",
+        "Chambers C",
+        "Zafar H",
+        "Jones L",
+        "McCarthy AM"
       ],
-      "doi": "10.1080/02656736.2026.2777063",
-      "journal": "International journal of hyperthermia : the official journal of European Society for Hyperthermic Oncology, North American Hyperthermia Group",
-      "pmid": "43219345",
-      "publication_date": "2027 Dec",
-      "title": "Optimized protocol of percutaneous radiofrequency ablation for patients with sub-cardiac colorectal liver metastases: a prospective cohort study.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219345/"
+      "doi": "10.1016/j.gore.2026.102269",
+      "journal": "Gynecologic oncology reports",
+      "pmid": "43225516",
+      "publication_date": "2027 Feb",
+      "title": "Accuracy of ovarian-adnexal reporting and data system 4 and 5 classification system in diverse patients in an academic health system: A cohort study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225516/"
+    },
+    {
+      "authors": [
+        "Li H",
+        "Tang Y",
+        "Peng L",
+        "Xiang L",
+        "Zhang Y",
+        "Wang Y"
+      ],
+      "doi": "10.3389/fnut.2026.1865671",
+      "journal": "Frontiers in nutrition",
+      "pmid": "43225511",
+      "publication_date": "2026",
+      "title": "Carbohydrate quality index and lung cancer incidence and lung cancer-specific mortality: a prospective PLCO cohort analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225511/"
+    },
+    {
+      "authors": [
+        "Pan M",
+        "Fu YJ",
+        "Chen T"
+      ],
+      "doi": "10.5937/jomb0-63260",
+      "journal": "Journal of medical biochemistry",
+      "pmid": "43225495",
+      "publication_date": "2026 Oct 9",
+      "title": "A novel prognostic signature combining serum inflammatory cytokines and cell-free telomere length in small cell lung cancer.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225495/"
+    },
+    {
+      "authors": [
+        "Anto B",
+        "Muthukrishnan S",
+        "Gangadhar L",
+        "Perumal IK",
+        "Alam MM",
+        "Hussien M"
+      ],
+      "doi": "10.1039/d6ra07030b",
+      "journal": "RSC advances",
+      "pmid": "43225490",
+      "publication_date": "2026 Dec 21",
+      "title": "Bioactive compound from Cyamopsis tetragonoloba pods: de novo modeling, biochemical profiling, and in vitro evaluation of antioxidant and anticancer properties.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225490/"
+    },
+    {
+      "authors": [
+        "Zeng J",
+        "Liu Z",
+        "Pan X",
+        "Tan L",
+        "Wang H",
+        "Guo Z"
+      ],
+      "doi": "10.5937/jomb0-66667",
+      "journal": "Journal of medical biochemistry",
+      "pmid": "43225487",
+      "publication_date": "2026 Oct 9",
+      "title": "Clinical utility of circulating pepsinogen indices, gastrin-17, and CA72-4 for early gastric cancer detection: A systematic review and diagnostic meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225487/"
+    },
+    {
+      "authors": [
+        "Al-Dabbagh J"
+      ],
+      "doi": "10.1155/jskc/5810117",
+      "journal": "Journal of skin cancer",
+      "pmid": "43225473",
+      "publication_date": "2026",
+      "title": "Integrating Artificial Intelligence With Noninvasive Imaging for Melanoma Diagnosis: Current Evidence, Clinical Challenges, and Future Directions.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225473/"
+    },
+    {
+      "authors": [
+        "Liao H",
+        "Zhang Y",
+        "Fu Y",
+        "Gao Y"
+      ],
+      "doi": "10.21037/gpm-2026-0019",
+      "journal": "Gynecology and pelvic medicine",
+      "pmid": "43225447",
+      "publication_date": "2026",
+      "title": "Machine learning identifies shared molecular alterations in cervical carcinogenesis from precancer to malignancy.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225447/"
+    },
+    {
+      "authors": [
+        "Antoniali G",
+        "Arena S",
+        "Cimmino L",
+        "Bubuianu IC",
+        "Caponnetto F",
+        "Parolini I"
+      ],
+      "doi": "10.3389/fimmu.2026.1947436",
+      "journal": "Frontiers in immunology",
+      "pmid": "43225428",
+      "publication_date": "2026",
+      "title": "NF-kappaB-regulated cytokines and chemokines represent core components of soluble and extracellular vescicle-associated SASP.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225428/"
+    },
+    {
+      "authors": [
+        "Al-Madhagi H"
+      ],
+      "doi": "10.5493/wjem.127097",
+      "journal": "World journal of experimental medicine",
+      "pmid": "43225416",
+      "publication_date": "2026 Dec 20",
+      "title": "Mechanisms and implications of glyceraldehyde-3-phosphate dehydrogenase upregulation in cancer: Minireview.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225416/"
+    },
+    {
+      "authors": [
+        "Maodaa S",
+        "Alawwad SA",
+        "Murshed M",
+        "Wang Z",
+        "Ammary A",
+        "Al Jawdah H"
+      ],
+      "doi": "10.2478/helm-2026-0025",
+      "journal": "Helminthologia",
+      "pmid": "43225406",
+      "publication_date": "2026 Sep",
+      "title": "Comprehensive phytochemical profiling and in vitro biological activity evaluation of Moltkiopsis ciliata leaves.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225406/"
+    },
+    {
+      "authors": [
+        "Gregoriou G",
+        "Neophytou CM",
+        "Karittevlis C",
+        "Kyriakou M",
+        "Ioannou P",
+        "Kyprianou I"
+      ],
+      "doi": "10.3389/fmolb.2026.1963414",
+      "journal": "Frontiers in molecular biosciences",
+      "pmid": "43225404",
+      "publication_date": "2026",
+      "title": "Loss of IFNA10 and IFNA4 promotes EMT-associated plasticity in HCC827 cells.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225404/"
+    },
+    {
+      "authors": [
+        "Liu J",
+        "Liu Y",
+        "Bian C",
+        "Zhao J",
+        "Ling C"
+      ],
+      "doi": "10.21037/gpm-2026-0035",
+      "journal": "Gynecology and pelvic medicine",
+      "pmid": "43225402",
+      "publication_date": "2026",
+      "title": "Single-port laparoscopic resection of a rare extraperitoneal prevesical leiomyoma mimicking gynecological pathology: a step-by-step video demonstration.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225402/"
+    },
+    {
+      "authors": [
+        "Chen H",
+        "Hu W",
+        "Lin X",
+        "Liao S",
+        "Zhao J"
+      ],
+      "doi": "10.21037/gpm-25-45",
+      "journal": "Gynecology and pelvic medicine",
+      "pmid": "43225397",
+      "publication_date": "2026",
+      "title": "Cervical polypoid endometriosis misdiagnosed as cervical malignancy: a case report.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225397/"
+    },
+    {
+      "authors": [
+        "Lefeuvre C",
+        "Le Duc-Banaszuk AS",
+        "Rexand-Galais F",
+        "Ducancelle A",
+        "Arbyn M"
+      ],
+      "doi": "10.21037/gpm-2026-0045",
+      "journal": "Gynecology and pelvic medicine",
+      "pmid": "43225392",
+      "publication_date": "2026",
+      "title": "Mailing vaginal or urine self-sampling kits for cervical cancer screening: a response to comments on the CapU4 trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225392/"
+    },
+    {
+      "authors": [
+        "Ferrero S",
+        "Centurioni MG",
+        "Alessandri F",
+        "Barra F"
+      ],
+      "doi": "10.21037/gpm-2026-0047",
+      "journal": "Gynecology and pelvic medicine",
+      "pmid": "43225391",
+      "publication_date": "2026",
+      "title": "Circulating tumor DNA in gynecologic cancers: from bench to bedside: a narrative review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225391/"
+    },
+    {
+      "authors": [
+        "Luo L",
+        "Wu Q",
+        "Liao R",
+        "Liu R",
+        "Zhang Q",
+        "Ni X"
+      ],
+      "doi": "10.3389/fonc.2026.1960652",
+      "journal": "Frontiers in oncology",
+      "pmid": "43225390",
+      "publication_date": "2026",
+      "title": "Association of proton pump inhibitor use with survival outcomes in patients with cancer receiving immune checkpoint inhibitors: a meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225390/"
+    },
+    {
+      "authors": [
+        "Branch MVL",
+        "Filho PB"
+      ],
+      "doi": "10.2478/joeb-2026-0023",
+      "journal": "Journal of electrical bioimpedance",
+      "pmid": "43225389",
+      "publication_date": "2026 Jan",
+      "title": "Bioelectrical impedance phase angle as a biomarker: A systematic review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225389/"
+    },
+    {
+      "authors": [
+        "Mitura-Lesiuk M",
+        "Górecki K",
+        "Witczak K",
+        "Greluk A",
+        "Zarychta J",
+        "Dubaj M"
+      ],
+      "doi": "10.32604/or.2026.081326",
+      "journal": "Oncology research",
+      "pmid": "43225382",
+      "publication_date": "2027",
+      "title": "Diagnosis and Risk Assessment in Neuroblastoma: Current Evidence and a Pilot Retrospective Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225382/"
+    },
+    {
+      "authors": [
+        "Oncology Research Editorial Office"
+      ],
+      "doi": "10.32604/or.2026.098454",
+      "journal": "Oncology research",
+      "pmid": "43225366",
+      "publication_date": "2027",
+      "title": "Retraction: miR-449a Suppresses Tumor Growth, Migration, and Invasion in Non-Small Cell Lung Cancer by Targeting a HMGB1-Mediated NF-kB Signaling Pathway.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225366/"
+    },
+    {
+      "authors": [
+        "Oncology Research Editorial Office"
+      ],
+      "doi": "10.32604/or.2026.098456",
+      "journal": "Oncology research",
+      "pmid": "43225363",
+      "publication_date": "2027",
+      "title": "Retraction: PRKAA1 Promotes Proliferation and Inhibits Apoptosis of Gastric Cancer Cells through Activating JNK1 and Akt Pathways.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225363/"
+    },
+    {
+      "authors": [
+        "Jamal F",
+        "Alsulaiman A",
+        "Sahwan O",
+        "Abidoye S",
+        "Klein Schwengber W",
+        "Bassam Sonbol M"
+      ],
+      "doi": "10.32604/or.2026.087064",
+      "journal": "Oncology research",
+      "pmid": "43225346",
+      "publication_date": "2027",
+      "title": "Biomarker-Driven Precision Oncology in Advanced Gastroesophageal Adenocarcinoma: Current Standards and Future Directions.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225346/"
+    },
+    {
+      "authors": [
+        "Wu LH",
+        "Huang MD",
+        "Lee CH"
+      ],
+      "doi": "10.32604/or.2026.086268",
+      "journal": "Oncology research",
+      "pmid": "43225345",
+      "publication_date": "2027",
+      "title": "Salmonella-Based Cancer Therapy: Strain-Dependent Immune Modulation, Tumor-Cell Responses, and Translational Challenges.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225345/"
+    },
+    {
+      "authors": [
+        "Liou GY",
+        "Ngo Bakinde R"
+      ],
+      "doi": "10.32604/or.2026.092311",
+      "journal": "Oncology research",
+      "pmid": "43225344",
+      "publication_date": "2027",
+      "title": "Lineage Transdifferentiation and Immune Heterogeneity: Mechanistic Insights into NEPC Development, Signaling and Drug Resistance.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225344/"
+    },
+    {
+      "authors": [
+        "Messina BM",
+        "Polizzi A",
+        "Jovanova E",
+        "Angjelova A",
+        "Leonforte F",
+        "Isola G"
+      ],
+      "doi": "10.32604/or.2026.083280",
+      "journal": "Oncology research",
+      "pmid": "43225341",
+      "publication_date": "2027",
+      "title": "Porphyromonas gingivalis as a Chronic Modulator of Oncogenic Processes in Oral Cancer: A Systematic Review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225341/"
+    },
+    {
+      "authors": [
+        "Kang YT",
+        "Hsiao TH",
+        "Chen Y",
+        "Chiang IT",
+        "Lee LW",
+        "Phan NN"
+      ],
+      "doi": "10.32604/or.2026.081243",
+      "journal": "Oncology research",
+      "pmid": "43225338",
+      "publication_date": "2027",
+      "title": "Spatial Transcriptomic Profiling Identifies Epithelial Heterogeneity and a Potential Lineage-Associated Marker in Breast Mucinous Cystadenocarcinoma.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225338/"
     },
     {
       "authors": [
         "Liu H",
-        "Dong P",
-        "Wang K",
-        "Yu B",
-        "Zhao C",
-        "Liu S"
+        "Yuan P",
+        "Zhang D",
+        "Shi D",
+        "Yu D",
+        "Xiong J"
       ],
-      "doi": "10.1002/cam4.72598",
-      "journal": "Cancer medicine",
-      "pmid": "43219341",
-      "publication_date": "2026 Dec",
-      "title": "TMEM233 Inhibits Ferroptosis by Regulating ADAM9, Promoting Malignant Progression in HGC27 Gastric Cancer Cells.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219341/"
+      "doi": "10.32604/or.2026.075043",
+      "journal": "Oncology research",
+      "pmid": "43225330",
+      "publication_date": "2027",
+      "title": "Prognostic and Predictive Value of BCKDK Protein Expression in Breast Cancer Patients Receiving Neoadjuvant Therapy.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225330/"
     },
     {
       "authors": [
-        "Li X",
-        "Wu Y",
-        "Jin Y"
+        "Tanzadehpanah H",
+        "Esfandiari AH",
+        "Alavi Kakhki SS",
+        "Mahmoudian RA",
+        "Shahdadi Sardou H",
+        "Mobarezi Z"
       ],
-      "doi": "10.1002/cbf.70360",
-      "journal": "Cell biochemistry and function",
-      "pmid": "43219330",
-      "publication_date": "2026 Dec",
-      "title": "CircRNAs in Triple-Negative Breast Cancer: A Comprehensive Review of Biological Roles and Clinical Application Prospects.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219330/"
+      "doi": "10.32604/or.2026.075665",
+      "journal": "Oncology research",
+      "pmid": "43225329",
+      "publication_date": "2027",
+      "title": "Granulocyte-Macrophage Colony-Stimulating Factor (GM-CSF) in Cancer Immunology: Friend or Foe?",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225329/"
     },
     {
       "authors": [
-        "Park SH",
-        "Jeong M",
-        "Myoung J",
-        "Kim H",
-        "Kong MJ",
-        "Jeon Y"
+        "Nakajima R",
+        "Zhou Y",
+        "Shirasawa M",
+        "Fikriyanti M",
+        "Iwanaga R",
+        "Bradford AP"
       ],
-      "doi": "10.1002/jcp.70273",
-      "journal": "Journal of cellular physiology",
-      "pmid": "43219307",
-      "publication_date": "2026 Dec",
-      "title": "CX-4945, CK2α Inhibitor, Induces Cell Death Through the Inhibition of Histone Deacetylase Activity in Melanoma.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219307/"
+      "doi": "10.32604/or.2026.086330",
+      "journal": "Oncology research",
+      "pmid": "43225328",
+      "publication_date": "2027",
+      "title": "Cyclin D1 Binds and Sequesters Overexpressed E2F1 in the Cytoplasm of Human Normal Fibroblasts.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225328/"
     },
     {
       "authors": [
-        "Huh G",
-        "Choi HG",
-        "Lee OH",
-        "Cho JH"
+        "Vukovic Derfi K",
+        "Tarle M",
+        "Hat K",
+        "Vasiljevic T",
+        "Müller D",
+        "Luksic I"
       ],
-      "doi": "10.11005/jbm.26.028",
-      "journal": "Journal of bone metabolism",
-      "pmid": "43219302",
-      "publication_date": "2026 Nov",
-      "title": "Fracture Risk after Thyroidectomy for Thyroid Cancer: A Matched Population-Based Cohort Study.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219302/"
+      "doi": "10.32604/or.2026.083630",
+      "journal": "Oncology research",
+      "pmid": "43225326",
+      "publication_date": "2027",
+      "title": "Altered Expression of UFMylation Pathway Proteins Is Linked with Cancer Stem Cell Features and Aggressive Clinical Phenotype of Head and Neck Cancer.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225326/"
     },
     {
       "authors": [
-        "Thanindratarn P",
-        "Chanalithichai N",
-        "Suwanaratana R"
+        "Chang YW",
+        "Chao WR",
+        "Fan FS"
       ],
-      "doi": "10.11005/jbm.25.1012",
-      "journal": "Journal of bone metabolism",
-      "pmid": "43219301",
-      "publication_date": "2026 Nov",
-      "title": "Effectiveness of Antiresorptive Therapy on Bone Mineral Density in Postmenopausal Breast Cancer Patients Receiving Letrozole.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219301/"
-    },
-    {
-      "authors": [],
-      "doi": "10.1002/jcla.70413",
-      "journal": "Journal of clinical laboratory analysis",
-      "pmid": "43219295",
-      "publication_date": "2026 Dec 21",
-      "title": "RETRACTION: \"MiR-10b inhibits migration and invasion of pancreatic ductal adenocarcinoma via regulating E2F7\".",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219295/"
+      "doi": "10.32604/or.2026.088082",
+      "journal": "Oncology research",
+      "pmid": "43225324",
+      "publication_date": "2027",
+      "title": "Durable Response to Oral Melphalan in Platinum-Refractory Metastatic Vaginal Clear Cell Carcinoma with Exploratory DNA-Repair Gene Findings: A Case Report.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225324/"
     },
     {
       "authors": [
-        "Özsoy İE",
-        "Tezcan MA",
-        "Metin B",
-        "Ekici MA",
-        "Turan O",
-        "Erdoğan H"
+        "Lyubchenko LN",
+        "Ghazaryan KA",
+        "Zapirov GM",
+        "Chernavina KM",
+        "Kaprin AD"
       ],
-      "doi": "10.4274/tjtcs.2026.2026-9-16",
-      "journal": "Turk gogus kalp damar cerrahisi dergisi",
-      "pmid": "43219283",
-      "publication_date": "2026 Dec 21",
-      "title": "Differentiation between second primary lung cancer and solitary pulmonary metastasis in patients with prior extrapulmonary malignancy: A comparative analysis of clinical, radiological, and pathological features.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219283/"
+      "doi": "10.32604/or.2026.087438",
+      "journal": "Oncology research",
+      "pmid": "43225322",
+      "publication_date": "2027",
+      "title": "From Biomarkers to Treatment Sequencing: A Practical Framework for Personalized Systemic Therapy in Urothelial Carcinoma.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225322/"
     },
     {
       "authors": [
-        "Gigic B",
-        "Jin T",
-        "Gomez MF",
-        "Hardikar S",
-        "Malekian F",
-        "Himbert C"
+        "Belviso I",
+        "Mazzeo F",
+        "Motti ML"
       ],
-      "doi": "10.1080/19490976.2026.2777104",
-      "journal": "Gut microbes",
-      "pmid": "43219279",
-      "publication_date": "2026 Dec 31",
-      "title": "The role of diet- and nutrient-associated gut microbiome composition in colorectal cancer survival - the ColoCare Study.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219279/"
+      "doi": "10.32604/or.2026.086172",
+      "journal": "Oncology research",
+      "pmid": "43225321",
+      "publication_date": "2027",
+      "title": "Modeling the Melanoma Tumor Microenvironment: From 3D Cultures to Predictive 4D In Vitro Platforms.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225321/"
     },
     {
       "authors": [
-        "Chauhan SK",
-        "Andresen NK",
-        "Skorstad G",
-        "Gilje B",
-        "Raj SX",
-        "Naume B"
+        "Ricciardi G",
+        "Ballato M",
+        "Tralongo P",
+        "Rossanese M",
+        "Pepe L",
+        "Ieni A"
       ],
-      "doi": "10.1080/2162402X.2026.2779419",
-      "journal": "Oncoimmunology",
-      "pmid": "43219277",
-      "publication_date": "2026 Dec 31",
-      "title": "Peripheral immune cell profiling of metastatic triple-negative breast cancer patients receiving chemotherapy with or without atezolizumab: treatment-induced changes and biomarkers of response.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219277/"
+      "doi": "10.32604/or.2026.086237",
+      "journal": "Oncology research",
+      "pmid": "43225318",
+      "publication_date": "2027",
+      "title": "The AR-ADAR2-PD-L1 Axis as a Prognostic Biomarker System in BCG-Treated High-Grade Papillary Urothelial Carcinoma: A Single-Center Retrospective Cohort Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225318/"
     },
     {
       "authors": [
-        "Sah DK",
-        "Aveni-Strafile PL",
-        "Bhoir S",
-        "Uhelski ML",
-        "Myers J",
-        "Cata JP"
+        "Chang YW",
+        "Chao WR",
+        "Fan FS"
       ],
-      "doi": "10.1002/jcp.70256",
-      "journal": "Journal of cellular physiology",
-      "pmid": "43219252",
-      "publication_date": "2026 Dec",
-      "title": "In Vitro and In Vivo Antitumor Effects of Methylnaltrexone in Combination With Cisplatin in Head and Neck Cancer.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219252/"
+      "doi": "10.32604/or.2026.089531",
+      "journal": "Oncology research",
+      "pmid": "43225311",
+      "publication_date": "2027",
+      "title": "Diphenidol-Induced Temporary Remission of Acute Myeloid Leukemia: A Case Report and Exploration of the Possible Mechanism.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225311/"
     },
     {
       "authors": [
-        "Bober SL",
-        "Pagan E",
-        "Ruggeri M",
-        "Gelber SI",
-        "Bagnardi V",
-        "Ruddy KJ"
+        "Ordas L",
+        "Bio Idrissou M",
+        "Cappabianca D",
+        "Kwon O",
+        "Bednarz B",
+        "Hernandez R"
       ],
-      "doi": "10.1002/cncr.70683",
-      "journal": "Cancer",
-      "pmid": "43219251",
-      "publication_date": "2026 Dec 15",
-      "title": "Sexual health in partnered and unpartnered women after breast cancer: Report from a joint analysis of two international, multisite, prospective, cohorts of young breast cancer survivors.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219251/"
+      "doi": "10.32604/or.2026.083013",
+      "journal": "Oncology research",
+      "pmid": "43225309",
+      "publication_date": "2027",
+      "title": "Low Dose Radiation by Lutetium-177 Abrogates NK-92 Cell Proliferation without Compromising Cytotoxicity against Prostate Cancer Cells.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225309/"
     },
     {
       "authors": [
-        "Li W",
-        "Liu B",
-        "Yang S",
-        "Liu Y",
-        "Chen X",
-        "Zeng H"
+        "Kot M",
+        "Koterba D"
       ],
-      "doi": "10.1021/acsnano.6c15377",
-      "journal": "ACS nano",
-      "pmid": "43219247",
-      "publication_date": "2026 Dec 21",
-      "title": "Bidirectional Hydrogen Bond-Anchored Molecular Mirror for Early Screening and Staging of Renal Cancer.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219247/"
+      "doi": "10.32604/or.2026.090334",
+      "journal": "Oncology research",
+      "pmid": "43225308",
+      "publication_date": "2027",
+      "title": "Mesenchymal Stem Cell-Derived Extracellular Vesicles (MSC-EVs) in Cancer: Drivers of Pro- and Antitumour Activity.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225308/"
     },
     {
       "authors": [
-        "Knudsen JE",
-        "Zahir M",
-        "Basin M",
-        "Dadabhoy A",
-        "Doshi C",
-        "Escobar D"
+        "Smirnov A",
+        "Francucci B",
+        "Dal Ben D",
+        "Gagliardi E",
+        "Lambertucci C",
+        "Spinaci A"
       ],
-      "doi": "10.1111/bju.70600",
-      "journal": "BJU international",
-      "pmid": "43219235",
-      "publication_date": "2026 Dec 20",
-      "title": "The preoperative haemoglobin, albumin, lymphocyte, and platelet (HALP) score predicts outcomes after radical cystectomy for bladder cancer.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219235/"
+      "doi": "10.32604/or.2026.088901",
+      "journal": "Oncology research",
+      "pmid": "43225306",
+      "publication_date": "2027",
+      "title": "Antagonist of A(2A)AR Blocks the Proliferation of Colon Cancer through Apoptosis According to 3D In Vitro Models.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225306/"
     },
     {
       "authors": [
-        "Van Laere E",
-        "Vanderhaegen J",
-        "Campens S",
-        "Prikken S",
-        "Claes L",
-        "Lemiere J"
+        "Zhang Z",
+        "Wu J",
+        "Chan KY",
+        "Lau TS",
+        "Wang CC"
       ],
-      "doi": "10.1080/08870446.2026.2777846",
-      "journal": "Psychology & health",
-      "pmid": "43219234",
-      "publication_date": "2026 Dec 20",
-      "title": "Identity and bodily experiences in emerging adult cancer survivors: a qualitative exploration.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219234/"
-    },
-    {
-      "authors": [
-        "Men Y",
-        "Shao Y",
-        "Li Y",
-        "Chen Y",
-        "Song Y",
-        "Wang H"
-      ],
-      "doi": "10.2174/0109298673512224261207175405",
-      "journal": "Current medicinal chemistry",
-      "pmid": "43219231",
-      "publication_date": "2026 Dec 18",
-      "title": "Pan-Cancer Analysis of RRP1B Reveals Prognostic Associations and Functional Effects in Melanoma Cells.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219231/"
-    },
-    {
-      "authors": [
-        "Monteleone-Haught A",
-        "Heilman SA",
-        "LiPira K",
-        "Orloff M",
-        "Aplin AE"
-      ],
-      "doi": "10.1111/pcmr.70146",
-      "journal": "Pigment cell & melanoma research",
-      "pmid": "43219218",
-      "publication_date": "2027 Jan",
-      "title": "Meeting Report From the 2026 CURE Ocular Melanoma (CURE OM) Global Science Meeting, Philadelphia, United States of America, September 2026.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219218/"
-    },
-    {
-      "authors": [
-        "Peinoit A",
-        "Mathiot L",
-        "Frenel JS",
-        "Robert M",
-        "Quintin J",
-        "Patsouris A"
-      ],
-      "doi": "10.1080/17425247.2026.2778215",
-      "journal": "Expert opinion on drug delivery",
-      "pmid": "43219213",
-      "publication_date": "2026 Dec 20",
-      "title": "Vepdegestrant (ARV-471), the first approved PROTAC: technology and clinical assessment.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219213/"
-    },
-    {
-      "authors": [
-        "Gourlan M",
-        "Roux L",
-        "Pereira A",
-        "Bord A",
-        "De Rekeneire Z",
-        "Bascou AL"
-      ],
-      "doi": "10.1111/bjhp.70140",
-      "journal": "British journal of health psychology",
-      "pmid": "43219201",
-      "publication_date": "2027 Feb",
-      "title": "Promoting sun-safe behaviours among primary school children: Findings from a pilot-controlled study of the Sun Week Intervention.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219201/"
-    },
-    {
-      "authors": [
-        "de Souza PRS",
-        "Borges AO",
-        "Santos FGP",
-        "Costa AGD",
-        "Lalwani PJ",
-        "de Melo MIA"
-      ],
-      "doi": "10.1002/jcb.70148",
-      "journal": "Journal of cellular biochemistry",
-      "pmid": "43219195",
-      "publication_date": "2026 Dec",
-      "title": "Tumor-Derived Soluble Factors Reprogram the Secretome of Primed Macrophages in Breast Cancer.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219195/"
-    },
-    {
-      "authors": [
-        "Han J",
-        "Tian Z",
-        "Si S",
-        "Ding L",
-        "Ji L",
-        "Gao X"
-      ],
-      "doi": "10.1155/cjgh/6616003",
-      "journal": "Canadian journal of gastroenterology & hepatology",
-      "pmid": "43219193",
-      "publication_date": "2026",
-      "title": "Development and Internal Validation of a Nomogram for Predicting Pathological Upgrade in Gastric Low-Grade Intraepithelial Neoplasia.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219193/"
-    },
-    {
-      "authors": [
-        "Ning B",
-        "Liu Q",
-        "Li X",
-        "Chen X",
-        "Ni Q",
-        "Li Y"
-      ],
-      "doi": "10.1002/mp.70810",
-      "journal": "Medical physics",
-      "pmid": "43219191",
-      "publication_date": "2027 Jan",
-      "title": "A pre-planning difficulty assessment framework based on target spatial characteristic value and spatial organ-at-risk conflict scores for VMAT.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219191/"
-    },
-    {
-      "authors": [
-        "Dong L",
-        "Bai J",
-        "Li Y",
-        "Wang J"
-      ],
-      "doi": "10.2174/0118715206537759261209114142",
-      "journal": "Anti-cancer agents in medicinal chemistry",
-      "pmid": "43219188",
-      "publication_date": "2026 Dec 17",
-      "title": "Honokiol Promotes G0/G1 Cell-Cycle Arrest and Apoptosis in WERI-Rb1 Retinoblastoma Cells.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219188/"
-    },
-    {
-      "authors": [
-        "Burgos-Ravanal R",
-        "Nuñez-Navarro N",
-        "Monroy-Cárdenas M",
-        "Morales-Guerrero S",
-        "Meléndez J",
-        "González-Aramundiz JV"
-      ],
-      "doi": "10.2174/0118715206533482261207103709",
-      "journal": "Anti-cancer agents in medicinal chemistry",
-      "pmid": "43219187",
-      "publication_date": "2026 Dec 17",
-      "title": "A C2-Symmetric Ethanoanthracene Derivative with P-Glycoprotein-modulating Activity in Human Colorectal Cancer Cells.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219187/"
-    },
-    {
-      "authors": [
-        "Hasan ÖZ"
-      ],
-      "doi": "10.2174/0115734064543607261211072721",
-      "journal": "Medicinal chemistry (Shariqah (United Arab Emirates))",
-      "pmid": "43219184",
-      "publication_date": "2026 Dec 17",
-      "title": "In Silico Screening of Plant-Derived Natural Products for Potential Dual BRD4/CDK9 Inhibitors in Triple-Negative Breast Cancer: Molecular Docking, Molecular Dynamics, MM-GBSA, and ADMET Analysis.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219184/"
-    },
-    {
-      "authors": [
-        "Xie Y",
-        "Liu Q",
-        "Long H",
-        "Hu H",
-        "Wu M",
-        "Meng S"
-      ],
-      "doi": "10.2174/0113894501548079261213070241",
-      "journal": "Current drug targets",
-      "pmid": "43219176",
-      "publication_date": "2026 Dec 17",
-      "title": "Potentilla discolor Profiling Supports Candidate Kaempferol-CDK2 Engagement in Esophageal Squamous Cell Carcinoma.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219176/"
-    },
-    {
-      "authors": [
-        "Zhang T",
-        "Zhang Y",
-        "Lee DH",
-        "Rezende LFM",
-        "Wang X",
-        "Mukamal KJ"
-      ],
-      "doi": "10.1093/eurheartj/ehag1029",
-      "journal": "European heart journal",
-      "pmid": "43219165",
-      "publication_date": "2026 Dec 21",
-      "title": "Long-term leisure-time physical activity and incident cardiovascular disease: importance of guideline adherence.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219165/"
-    },
-    {
-      "authors": [
-        "Xu G",
-        "Chen H",
-        "Wang X",
-        "Chen Y",
-        "Liu F",
-        "Qin Y"
-      ],
-      "doi": "10.1021/acssensors.5c04236",
-      "journal": "ACS sensors",
-      "pmid": "43219133",
-      "publication_date": "2026 Dec 20",
-      "title": "Machine Learning-Enhanced Multi-Output Aptasensor Based on Multiply-Primed Rolling Circle Amplification-CRISPR/Cas12a for Rapid Detection of Enterococcus faecalis Related to Colorectal Cancer.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219133/"
+      "doi": "10.32604/or.2026.085305",
+      "journal": "Oncology research",
+      "pmid": "43225305",
+      "publication_date": "2027",
+      "title": "Spatial Multi-Omics Dissecting Drug Resistance and Therapeutic Vulnerability in Ovarian Cancer: Insights Primarily from High-Grade Serous Carcinoma.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225305/"
     },
     {
       "authors": [
         "Hu Y",
-        "Guo M",
-        "Li M",
-        "Chen J",
-        "Yang G",
-        "Wang Z"
+        "Corcoy R",
+        "Mato E"
       ],
-      "doi": "10.1002/jev2.70431",
-      "journal": "Journal of extracellular vesicles",
-      "pmid": "43219081",
-      "publication_date": "2026 Dec",
-      "title": "Tumor Cell-Derived EVs Loaded With Trifluoperazine Enhance Cancer Cell Brittleness via Cholesterol Modulation.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219081/"
+      "doi": "10.32604/or.2026.089696",
+      "journal": "Oncology research",
+      "pmid": "43225304",
+      "publication_date": "2027",
+      "title": "Beyond a Molecular Link: Rethinking the Leptin-Leptin Receptor Axis in Thyroid Cancer.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225304/"
     },
     {
       "authors": [
-        "Tao D",
-        "Shi S",
-        "Wang Y",
-        "Li S",
-        "Zhang Q",
-        "Chen R"
+        "Shih IC",
+        "Ma CY",
+        "Wang HD",
+        "Yuh CH"
       ],
-      "doi": "10.1002/smtd.71318",
-      "journal": "Small methods",
-      "pmid": "43219076",
-      "publication_date": "2026 Dec 20",
-      "title": "Scaffold-Free crDNA or crRNA Guides Wee2Cas12a to Mediate Trans-Cleavage Activity With Enhanced Specificity.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219076/"
+      "doi": "10.32604/or.2026.086574",
+      "journal": "Oncology research",
+      "pmid": "43225303",
+      "publication_date": "2027",
+      "title": "PRS-OPT-Guided Optimization Identifies a Metabolically Selective Combination of N-Acetylcysteine, Valproic Acid, and Indomethacin for Hepatocellular Carcinoma.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225303/"
     },
     {
       "authors": [
-        "Gómez-Durán DC",
-        "Quevedo-Otero MF",
-        "Pineres-Villarreal MP",
-        "Duran-Marquez K",
-        "Bahamon-Mecon LD",
-        "Martinez-Rojas EJ"
-      ],
-      "doi": "10.1080/17533015.2026.2780167",
-      "journal": "Arts & health",
-      "pmid": "43219067",
-      "publication_date": "2026 Dec 20",
-      "title": "Crochet, gender and care: a mixed-methods feasibility study of a Complementary Arts activity for informal caregivers in paediatric oncology (Colombia).",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219067/"
-    },
-    {
-      "authors": [
-        "Yin C",
-        "Chen J",
-        "Luo B",
-        "Yang J",
-        "Shi S",
-        "Wu S"
-      ],
-      "doi": "10.1002/jbio.70425",
-      "journal": "Journal of biophotonics",
-      "pmid": "43218963",
-      "publication_date": "2026 Dec",
-      "title": "Refractive-Index Sensing and Lung Cancer Biomarker Detection Using a Tapered Graded-Index Multimode Fiber.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43218963/"
-    },
-    {
-      "authors": [
-        "Orzaţă DM",
-        "Cozma GV",
-        "Moldoveanu AI",
-        "Dan RG",
-        "Mederle OA",
-        "Zară F"
-      ],
-      "doi": "10.47162/RJME.67.3.08",
-      "journal": "Romanian journal of morphology and embryology = Revue roumaine de morphologie et embryologie",
-      "pmid": "43218950",
-      "publication_date": "2026 Jul-Sep",
-      "title": "Mucinous colon adenocarcinoma: clinicopathological characteristics and surgical management in a retrospective study.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43218950/"
-    },
-    {
-      "authors": [
-        "Moayedi-Nia S",
-        "Chambers C",
-        "Moineddin R",
-        "Glazier RH",
-        "Nambiar D",
-        "Benoit AC"
-      ],
-      "doi": "10.1111/hiv.70387",
-      "journal": "HIV medicine",
-      "pmid": "43218929",
-      "publication_date": "2026 Dec 20",
-      "title": "Trends in cancer screening among people living with HIV in Ontario, Canada, 2017-2023: A population-based analysis.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43218929/"
-    },
-    {
-      "authors": [
-        "Santiago-Rodríguez EJ",
-        "Doose M",
-        "Senft Everson N",
-        "Vanderpool RC",
-        "Tonorezos ES",
-        "Mollica MA"
-      ],
-      "doi": "10.1177/19427891261518406",
-      "journal": "Population health management",
-      "pmid": "43218896",
-      "publication_date": "2026 Dec 20",
-      "title": "Perceptions of Primary Care Coordination and Health Care Quality by Cancer History: A HINTS 7 Analysis.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43218896/"
-    },
-    {
-      "authors": [
-        "Kim JH",
-        "Ha S",
-        "Yoon J",
-        "Yu S",
-        "Yun J",
-        "Lee M"
-      ],
-      "doi": "10.1002/advs.79354",
-      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
-      "pmid": "43218852",
-      "publication_date": "2026 Dec 20",
-      "title": "Bulk Transcriptomic Foundation Modeling for Predictive Transfer and Gene-Level Interpretation.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43218852/"
-    },
-    {
-      "authors": [
-        "Qi X",
-        "Zhang Z"
-      ],
-      "doi": "10.1002/brb3.71947",
-      "journal": "Brain and behavior",
-      "pmid": "43218847",
-      "publication_date": "2026 Dec",
-      "title": "Development and Validation of a Parsimonious Metabolomic Risk Score for Incident Ischemic Stroke in the UK Biobank.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43218847/"
-    },
-    {
-      "authors": [
-        "Alameda JP",
-        "Ramírez Á",
-        "García-Fernández RA",
-        "Navarro M",
-        "Page A",
-        "Segovia JC"
-      ],
-      "doi": "10.18632/aging.206456",
-      "journal": "Aging",
-      "pmid": "43218839",
-      "publication_date": "2026 Dec 18",
-      "title": "Correction for: Premature aging and cancer development in transgenic mice lacking functional CYLD.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43218839/"
-    },
-    {
-      "authors": [
-        "Chen F",
-        "Cai H",
-        "Zhao J"
-      ],
-      "doi": "10.1177/03008916261509830",
-      "journal": "Tumori",
-      "pmid": "43218836",
-      "publication_date": "2026 Dec 20",
-      "title": "Anticancer drug safety in NSCLC: A comparative FAERS study by FDA approval pathway.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43218836/"
-    },
-    {
-      "authors": [
-        "Kose N",
-        "Unome S",
-        "Hiraoka S",
-        "Oi M",
-        "Aiba M",
-        "Imai K"
-      ],
-      "doi": "10.1002/cnr2.70809",
-      "journal": "Cancer reports (Hoboken, N.J.)",
-      "pmid": "43218829",
-      "publication_date": "2026 Dec",
-      "title": "Delayed Hepatogastric Fistula Following Radiofrequency Ablation During Atezolizumab Plus Bevacizumab Therapy for Hepatocellular Carcinoma: A Case Report.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43218829/"
-    },
-    {
-      "authors": [
-        "Jeong JS",
-        "Kim GH",
-        "Park KH",
-        "Jang KU",
-        "Cha EJ",
-        "Heo J"
-      ],
-      "doi": "10.1111/pin.70219",
-      "journal": "Pathology international",
-      "pmid": "43218826",
-      "publication_date": "2026 Dec",
-      "title": "Clinicopathologic and Prognostic Implications of SMAD4 and BRAF Alterations in Colorectal Cancer.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43218826/"
-    },
-    {
-      "authors": [
-        "Foster L",
-        "Sayre MM",
-        "O'Neill B",
-        "Kobetz-Kerman EN",
-        "Schaefer Solle N",
-        "Caban-Martinez AJ"
-      ],
-      "doi": "10.1097/JOM.0000000000003964",
-      "journal": "Journal of occupational and environmental medicine",
-      "pmid": "43218818",
-      "publication_date": "2026 Dec 21",
-      "title": "Health and Safety Promoters and Risks in Volunteer Fire Departments in a Semi-Rural Appalachian Region: A Photovoice-Informed Qualitative Study.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43218818/"
-    },
-    {
-      "authors": [
-        "Chiaravalloti A",
-        "Vanni G",
-        "Formica V",
-        "Di Biagio D",
-        "Samarxhiu S",
-        "Zanon C"
-      ],
-      "doi": "10.1177/03008916261512653",
-      "journal": "Tumori",
-      "pmid": "43218817",
-      "publication_date": "2026 Dec 20",
-      "title": "Incidental findings documented in routine staging [18F]FDG PET/CT reports for breast and colorectal cancer: A retrospective two-cohort audit.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43218817/"
-    },
-    {
-      "authors": [
-        "Zang Y",
-        "Zeng X",
-        "Xu B",
-        "Yu F",
-        "Du Y",
-        "Yang Y"
-      ],
-      "doi": "10.1002/advs.78995",
-      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
-      "pmid": "43218781",
-      "publication_date": "2026 Dec 20",
-      "title": "Lensless Multimode-Fiber Microendoscopy Resolves Nuclear Morphology in Vivo in an Orthotopic Lung Tumor Model.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43218781/"
-    },
-    {
-      "authors": [
-        "Bidarimath M",
-        "Cesta MF",
-        "Konrad KS",
-        "Harris SF",
-        "Shockley KR",
-        "Cunny HC"
-      ],
-      "doi": "10.1177/01926233261512376",
-      "journal": "Toxicologic pathology",
-      "pmid": "43218774",
-      "publication_date": "2026 Dec 20",
-      "title": "Prechronic Hyperplasia and Inflammation as Early Indicators of Lung Carcinogenesis in National Toxicology Program Rodent Studies.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43218774/"
-    },
-    {
-      "authors": [
-        "Zhao X",
-        "Wu J",
-        "Shi T",
-        "Li B",
-        "Xue J",
-        "Li S"
-      ],
-      "doi": "10.1002/advs.79060",
-      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
-      "pmid": "43218767",
-      "publication_date": "2026 Dec 20",
-      "title": "Biologically Informed Deep Learning Framework Decoding Immune Cell Differentiation for Patient Representation.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43218767/"
-    },
-    {
-      "authors": [
-        "Darabos K",
-        "Devine KA",
-        "Ognyanova K",
-        "Desbiens S",
-        "McHugh S",
-        "Liu N"
-      ],
-      "doi": "10.1002/pon.70673",
-      "journal": "Psycho-oncology",
-      "pmid": "43218757",
-      "publication_date": "2026 Dec",
-      "title": "Beyond Network Size: A Longitudinal Mixed-Methods Study of Social Network Change and Psychosocial Outcomes Among Adolescents and Young Adults With Cancer.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43218757/"
-    },
-    {
-      "authors": [
-        "Li H",
-        "Lin X",
-        "Li Q",
-        "Wang Y",
-        "Shao H",
-        "Jiang W"
-      ],
-      "doi": "10.1186/s13014-026-02931-9",
-      "journal": "Radiation oncology (London, England)",
-      "pmid": "43218754",
-      "publication_date": "2026 Oct 1",
-      "title": "A novel 3D-printed applicator for image-guided interstitial brachytherapy in locally advanced cervical cancer: superior dosimetry, efficacy, and safety.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43218754/"
-    },
-    {
-      "authors": [
-        "Skrodzka MJ",
-        "Mazur LM",
-        "Zachanowicz E",
-        "Maliszewska I",
-        "Polaszek M",
-        "Detyna J"
-      ],
-      "doi": "10.1002/jbm.b.70205",
-      "journal": "Journal of biomedical materials research. Part B, Applied biomaterials",
-      "pmid": "43218752",
-      "publication_date": "2026 Dec",
-      "title": "Extrusion 3D-Printed Alginate-Chitosan Hydrogels for Preserving Methylene Blue Photochemical Activity in Antimicrobial Photodynamic Therapy.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43218752/"
-    },
-    {
-      "authors": [
-        "Alam SSM",
-        "Samanta A",
-        "Ali S",
-        "Hoque M"
-      ],
-      "doi": "10.1186/s43046-026-00429-9",
-      "journal": "Journal of the Egyptian National Cancer Institute",
-      "pmid": "43218750",
-      "publication_date": "2026 Dec 20",
-      "title": "Identification of candidate PD-L1-targeting peptides through virtual screening, molecular docking, and molecular dynamics simulations.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43218750/"
-    },
-    {
-      "authors": [
+        "Qin Y",
+        "Jin Y",
         "Zhang X",
-        "Li D",
-        "Wu W",
-        "Li H",
-        "Fan R"
+        "Zhou B",
+        "Gu R",
+        "Lu N"
       ],
-      "doi": "10.1007/s00423-026-04201-4",
-      "journal": "Langenbeck's archives of surgery",
-      "pmid": "43218742",
-      "publication_date": "2026 Aug 27",
-      "title": "Effect of multimodal prehabilitation with wearable device monitoring in lung cancer patients after neoadjuvant therapy: a randomized controlled trial.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43218742/"
+      "doi": "10.32604/or.2026.088779",
+      "journal": "Oncology research",
+      "pmid": "43225301",
+      "publication_date": "2027",
+      "title": "Metabolic Plasticity and Therapeutic Vulnerabilities in Uveal Melanoma: A Review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225301/"
     },
     {
       "authors": [
-        "Halis Y",
-        "Orhan Ö",
-        "Parlak İ",
-        "Şener M",
-        "Öz A"
+        "Łomża-Łaba A",
+        "Knetki-Wróblewska M",
+        "Gil M",
+        "Krawczyk P",
+        "Winiarczyk K",
+        "Wojas-Krawczyk K"
       ],
-      "doi": "10.1007/s13187-026-03083-w",
-      "journal": "Journal of cancer education : the official journal of the American Association for Cancer Education",
-      "pmid": "43218739",
-      "publication_date": "2026 Dec 21",
-      "title": "How Reliable are AI Chatbots in Answering Patient Questions About Breast Imaging? A Blinded Expert Evaluation of Three Large Language Models.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43218739/"
+      "doi": "10.32604/or.2026.084434",
+      "journal": "Oncology research",
+      "pmid": "43225300",
+      "publication_date": "2027",
+      "title": "Efficacy and Safety of First-Line Chemoimmunotherapy with Durvalumab or Atezolizumab in Extensive-Stage of Small-Cell Lung Cancer in Real World Practice.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225300/"
     },
     {
       "authors": [
-        "Domínguez Argomedo R",
-        "de Pablos-Rodríguez P",
-        "Domínguez Escrig JL",
-        "Vera Véliz A",
-        "Beamud Cortés M",
-        "García Cortés Á"
+        "Koulouridi A",
+        "Messaritakis I",
+        "Psaroudaki E",
+        "Vogiatzoglou K",
+        "Sfakianaki M",
+        "Chondrozoumaki M"
       ],
-      "doi": "10.1007/s11701-026-04401-6",
-      "journal": "Journal of robotic surgery",
-      "pmid": "43218711",
-      "publication_date": "2026 Dec 21",
-      "title": "Partial-gland ablation versus radical prostatectomy: a propensity score-matched comparison of failure-free survival.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43218711/"
+      "doi": "10.32604/or.2026.085837",
+      "journal": "Oncology research",
+      "pmid": "43225299",
+      "publication_date": "2027",
+      "title": "Circulating Tumor Cells and Cell-Free DNA during Three or Six Months of Adjuvant Chemotherapy in Stage III Colorectal Cancer.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225299/"
     },
     {
       "authors": [
-        "Cheah I",
-        "Gelissen IC",
-        "Hunter J",
-        "Harnett JE"
+        "Delrue C",
+        "Speeckaert R",
+        "Speeckaert MM"
       ],
-      "doi": "10.1007/s40264-026-01775-2",
-      "journal": "Drug safety",
-      "pmid": "43218705",
-      "publication_date": "2026 Dec 21",
-      "title": "Reporting of Adverse Events Associated with the Use of Cannabis-Based Products in People Living with Cancer: Key Stakeholder Perspectives.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43218705/"
+      "doi": "10.32604/or.2026.092821",
+      "journal": "Oncology research",
+      "pmid": "43225297",
+      "publication_date": "2027",
+      "title": "Extracellular Vesicles as Regulators of Immune Checkpoint Networks in Cancer: Beyond PD-L1.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225297/"
     },
     {
       "authors": [
-        "Li W",
-        "Wang Y",
-        "Liu F",
-        "Yao Z",
-        "Wang S",
-        "Zheng Y"
+        "Frumento D",
+        "Țălu Ș"
       ],
-      "doi": "10.1186/s41824-026-00345-0",
-      "journal": "EJNMMI reports",
-      "pmid": "43218702",
-      "publication_date": "2026 Dec 21",
-      "title": "Risk factors for predicting the occult mediastinal-hilar lymph node metastasis in non-small cell lung cancer patients with negative or symmetric uptake pattern on pretreatment F-18 fluorodeoxyglucose PET/CT.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43218702/"
+      "doi": "10.32604/or.2026.082542",
+      "journal": "Oncology research",
+      "pmid": "43225296",
+      "publication_date": "2027",
+      "title": "Immunological Interactions of Carbon Nanomaterials: Translational Perspectives in Oncology Drug Development.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225296/"
     },
     {
       "authors": [
-        "Gritsiuta AI",
-        "Marinelli M",
-        "Radfar P",
-        "Yazditabar J",
-        "Zhang JR",
-        "Abbas AE"
+        "Mosleh B",
+        "Papaporfyriou A",
+        "Fuereder T",
+        "Prosch H",
+        "Widder J",
+        "Oberndorfer F"
       ],
-      "doi": "10.1007/s11701-026-04396-0",
-      "journal": "Journal of robotic surgery",
-      "pmid": "43218700",
-      "publication_date": "2026 Dec 21",
-      "title": "Robotic versus video-assisted thoracoscopic lobectomy in high-risk patients with non-small cell lung cancer: a multicenter propensity-matched study.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43218700/"
+      "doi": "10.32604/or.2026.090917",
+      "journal": "Oncology research",
+      "pmid": "43225295",
+      "publication_date": "2027",
+      "title": "Prognostic Value of Nodal Downstaging after Neoadjuvant Chemoimmunotherapy for Non-Small Cell Lung Cancer.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225295/"
     },
     {
       "authors": [
-        "Zhang X",
-        "Chen J",
-        "Lu J",
-        "Wang Y",
-        "Jin K",
-        "Liang Q"
+        "Yuan F",
+        "Zhang M",
+        "Yan X",
+        "Liang W",
+        "Fang L"
       ],
-      "doi": "10.1002/advs.79377",
-      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
-      "pmid": "43218695",
-      "publication_date": "2026 Dec 20",
-      "title": "Generative Diffusion Modeling for Phase Recognition and Prediction in Endoscopic Submucosal Dissection.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43218695/"
+      "doi": "10.3389/fonc.2026.2004345",
+      "journal": "Frontiers in oncology",
+      "pmid": "43225293",
+      "publication_date": "2026",
+      "title": "Cell-free DNA methylation versus microRNAs for the diagnosis of ovarian cancer: a meta-analysis and adjusted indirect comparison of diagnostic test accuracy.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225293/"
     },
     {
       "authors": [
-        "Kazanowski M",
-        "Lesiak P",
-        "Wierzbicki J",
-        "Kapturkiewicz B",
-        "Marano L",
-        "Boccardi V"
+        "Kechinski CP",
+        "da Rosa MC",
+        "Hautrive TP",
+        "Flores CD",
+        "Immich LC",
+        "Tartari RF"
       ],
-      "doi": "10.1007/s40520-026-03528-8",
-      "journal": "Aging clinical and experimental research",
-      "pmid": "43218688",
-      "publication_date": "2026 Sep 26",
-      "title": "Association of the 5-item modified frailty index and chronological age with postoperative length of stay after CRS-HIPEC: a single-centre cohort study.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43218688/"
+      "doi": "10.1155/anem/4596877",
+      "journal": "Anemia",
+      "pmid": "43225292",
+      "publication_date": "2026",
+      "title": "Preoperative Anemia as a Marker of Clinical and Functional Vulnerability in Older Adults Scheduled for Elective Noncardiac Surgery: A Retrospective Cross-Sectional Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225292/"
     },
     {
       "authors": [
-        "Ahmed S",
-        "Murtada A",
-        "Martin S",
-        "Haq MU",
-        "Javed MA"
+        "Esteban-Garcia M",
+        "Browne IM",
+        "Okines AFC"
       ],
-      "doi": "10.1007/s10151-026-03424-3",
-      "journal": "Techniques in coloproctology",
-      "pmid": "43218672",
-      "publication_date": "2026 Sep 30",
-      "title": "Single-port robotic transanal minimally invasive surgery using a novel access port: initial prospective consecutive case series from the UK.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43218672/"
+      "doi": "10.32604/or.2026.090148",
+      "journal": "Oncology research",
+      "pmid": "43225291",
+      "publication_date": "2027",
+      "title": "From Trastuzumab to Trastuzumab Deruxtecan: Two Decades of Progress in HER2-Positive Advanced Breast Cancer, with a Focus on Central Nervous System Disease.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225291/"
     },
     {
       "authors": [
-        "Kesavan S",
-        "Norpi ASM",
-        "Roslei ASM",
-        "Yen KP",
-        "Shamsuddin AF",
-        "Razali FN"
+        "Kielbik M",
+        "Szulc-Kielbik I",
+        "Przygodzka P",
+        "Nowak M",
+        "Wilczyński J",
+        "Klink M"
       ],
-      "doi": "10.1186/s43046-026-00430-2",
-      "journal": "Journal of the Egyptian National Cancer Institute",
-      "pmid": "43218670",
-      "publication_date": "2026 Dec 20",
-      "title": "Advances in nanotechnology-based vaccine delivery for breast cancer: formulation strategies, mechanisms, and therapeutic applications.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43218670/"
+      "doi": "10.32604/or.2026.085844",
+      "journal": "Oncology research",
+      "pmid": "43225288",
+      "publication_date": "2027",
+      "title": "SNAIL 1 and SNAIL 2 in Chemoresistance and Invasive Potential of Ovarian Cancer-In Vitro and Ex Vivo Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225288/"
+    },
+    {
+      "authors": [
+        "Kinoshita J",
+        "Fushida S",
+        "Inaki N"
+      ],
+      "doi": "10.32604/or.2026.088024",
+      "journal": "Oncology research",
+      "pmid": "43225285",
+      "publication_date": "2027",
+      "title": "Cancer-Associated Fibroblasts in Gastric Cancer Peritoneal Metastasis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225285/"
+    },
+    {
+      "authors": [
+        "Ilmi AN",
+        "Nugroho RA",
+        "Junedi S",
+        "Goto H"
+      ],
+      "doi": "10.32604/or.2026.083351",
+      "journal": "Oncology research",
+      "pmid": "43225282",
+      "publication_date": "2027",
+      "title": "Transcriptional Control as a Therapeutic Strategy in Acute Myeloid Leukemia.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225282/"
+    },
+    {
+      "authors": [
+        "Winsko-Szczęsnowicz K",
+        "Konieczna A",
+        "Świderska K",
+        "Holánek M",
+        "Dubiański R",
+        "Rušinová L"
+      ],
+      "doi": "10.32604/or.2026.089591",
+      "journal": "Oncology research",
+      "pmid": "43225280",
+      "publication_date": "2027",
+      "title": "Germline BRCA1/2 Mutations and Outcomes of First-Line Pembrolizumab plus Chemotherapy in Advanced Triple-Negative Breast Cancer: A CEBCC-101 Biomarker Subanalysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225280/"
+    },
+    {
+      "authors": [
+        "Jeng JC",
+        "Lin YT",
+        "Wang J",
+        "Shih FY",
+        "Li YX",
+        "Li TC"
+      ],
+      "doi": "10.32604/or.2026.089996",
+      "journal": "Oncology research",
+      "pmid": "43225279",
+      "publication_date": "2027",
+      "title": "MiR-548b-5p Is Associated with Poor Post-Resection Prognosis and Promotes Tumorigenesis by Targeting ZBTB38 in Hepatocellular Carcinoma.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225279/"
+    },
+    {
+      "authors": [
+        "Dmitrieva AM",
+        "Yang Q",
+        "Lesch R",
+        "Liguori R",
+        "Ruff AL",
+        "Gewalt T"
+      ],
+      "doi": "10.32604/or.2026.082591",
+      "journal": "Oncology research",
+      "pmid": "43225278",
+      "publication_date": "2027",
+      "title": "Identification of TXNDC16 Expression Pattern in Small Cell Lung Cancer.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225278/"
+    },
+    {
+      "authors": [
+        "Kokkali S",
+        "Sarantis P",
+        "Tsakirakis N",
+        "Anastasiou IA",
+        "Keratsa P",
+        "Arnogiannaki N"
+      ],
+      "doi": "10.32604/or.2026.082480",
+      "journal": "Oncology research",
+      "pmid": "43225277",
+      "publication_date": "2027",
+      "title": "Immune Checkpoint Blockade in Soft Tissue Sarcoma: Treatment Efficacy and Biomarker Exploration.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225277/"
+    },
+    {
+      "authors": [
+        "Coca-Pelaz A",
+        "Hellquist H",
+        "Stenman G",
+        "Castelo-Branco P",
+        "Nadal A",
+        "Ferlito A"
+      ],
+      "doi": "10.32604/or.2026.089593",
+      "journal": "Oncology research",
+      "pmid": "43225276",
+      "publication_date": "2027",
+      "title": "Epigenetic Dysregulation in Thyroid Cancer: From Molecular Mechanisms to Precision Oncology.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225276/"
+    },
+    {
+      "authors": [
+        "Zhang N",
+        "Dong C",
+        "Sha T",
+        "Tang H",
+        "Xu R",
+        "Cheng F"
+      ],
+      "doi": "10.32604/or.2026.093942",
+      "journal": "Oncology research",
+      "pmid": "43225275",
+      "publication_date": "2027",
+      "title": "Exosomal Glycyl-tRNA Synthetase Is Associated with Resistance-Associated Phenotypes in HR-Positive Breast Cancer.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225275/"
+    },
+    {
+      "authors": [
+        "Borella F",
+        "Cosma S",
+        "Gallio N",
+        "Dragone G",
+        "Arridu S",
+        "Capella G"
+      ],
+      "doi": "10.32604/or.2026.084204",
+      "journal": "Oncology research",
+      "pmid": "43225273",
+      "publication_date": "2027",
+      "title": "Endocrine Therapy in Low-Grade Serous Ovarian Cancer: From Biological Rationale to Emerging Combination Strategies.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225273/"
+    },
+    {
+      "authors": [],
+      "doi": "10.2147/IJN.S675367",
+      "journal": "International journal of nanomedicine",
+      "pmid": "43225270",
+      "publication_date": "2026",
+      "title": "Erratum: Composite Liposomes Encapsulating Nanozymes Enable Targeted Magnetic Resonance Imaging and Synergistic Therapy for Liver Cancer [Correction].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225270/"
+    },
+    {
+      "authors": [
+        "Patel H",
+        "Mathew S"
+      ],
+      "doi": "10.32604/or.2026.092007",
+      "journal": "Oncology research",
+      "pmid": "43225266",
+      "publication_date": "2027",
+      "title": "Immunotherapeutic Advances and Challenges in Ewing Sarcoma.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225266/"
     }
   ],
-  "report_date": "2026-12-21",
-  "report_url": "daily/2026-12-21.md",
-  "trials": [],
-  "window_end": "2026-12-21",
-  "window_start": "2026-12-18"
+  "report_date": "2026-12-22",
+  "report_url": "daily/2026-12-22.md",
+  "trials": [
+    {
+      "conditions": [
+        "Chronic Graft vs. Host Disease"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT00092235",
+      "phases": [],
+      "sponsor": "National Cancer Institute (NCI)",
+      "status": "RECRUITING",
+      "study_type": "OBSERVATIONAL",
+      "title": "Natural History Study of Clinical and Biological Factors Determining Outcomes in Chronic Graft-Versus-Host Disease",
+      "url": "https://clinicaltrials.gov/study/NCT00092235"
+    },
+    {
+      "conditions": [
+        "Allograft",
+        "Allogeneic Cell Transplantaion",
+        "Hematological Malignancy",
+        "Solid Tumor"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT00894049",
+      "phases": [
+        "PHASE2"
+      ],
+      "sponsor": "Institut Paoli-Calmettes",
+      "status": "COMPLETED",
+      "study_type": "INTERVENTIONAL",
+      "title": "A Study Comparing Non Myeloablative (Flu-TBI) and Reduced Intensity (FLU-BU-ATG) Conditioning in Allogenic Transplantation",
+      "url": "https://clinicaltrials.gov/study/NCT00894049"
+    },
+    {
+      "conditions": [
+        "Advanced Solid Tumour"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT07331155",
+      "phases": [
+        "PHASE2"
+      ],
+      "sponsor": "Nanjing Leads Biolabs Co.,Ltd",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "A Phase II Clinical Study of LBL-024 Combination Therapy in Patients With Advanced Solid Tumour[Substudy 03(ESCC)]",
+      "url": "https://clinicaltrials.gov/study/NCT07331155"
+    },
+    {
+      "conditions": [
+        "Fracture",
+        "Epiduritis",
+        "Solid Cancer",
+        "Spinal Metastases"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT08008000",
+      "phases": [
+        "PHASE2"
+      ],
+      "sponsor": "University Hospital, Strasbourg, France",
+      "status": "NOT_YET_RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "Combined Ablation, Vertebroplasty and Stereotactic Radiotherapy for Prevention of Pathological Fractures and Tumor Epiduritis",
+      "url": "https://clinicaltrials.gov/study/NCT08008000"
+    },
+    {
+      "conditions": [
+        "Prostatic Neoplasms"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT01946204",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "Aragon Pharmaceuticals, Inc.",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "A Study of Apalutamide (ARN-509) in Men With Non-Metastatic Castration-Resistant Prostate Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT01946204"
+    },
+    {
+      "conditions": [
+        "Medulloblastoma"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT04696029",
+      "phases": [
+        "PHASE2"
+      ],
+      "sponsor": "Giselle Sholler",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "DFMO as Maintenance Therapy for Molecular High/Very High Risk and Relapsed Medulloblastoma",
+      "url": "https://clinicaltrials.gov/study/NCT04696029"
+    },
+    {
+      "conditions": [
+        "ER+ HER2- Advanced Breast Cancer",
+        "High-grade Serous Ovarian Cancer (HGSOC)"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT06188520",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "sponsor": "AstraZeneca",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "A First-in-human Dose Escalation and Expansion Study to Evaluate the Safety, and Tolerability of AZD8421 Alone or in Combination in Participants With Selected Advanced or Metastatic Solid Tumors",
+      "url": "https://clinicaltrials.gov/study/NCT06188520"
+    },
+    {
+      "conditions": [
+        "Bone Metastases From Solid Tumors"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT08007896",
+      "phases": [],
+      "sponsor": "Yonsei University",
+      "status": "RECRUITING",
+      "study_type": "OBSERVATIONAL",
+      "title": "Predicting Survival in People Receiving Palliative Radiotherapy for Bone Metastases (SMART-RT)",
+      "url": "https://clinicaltrials.gov/study/NCT08007896"
+    },
+    {
+      "conditions": [
+        "Lung Cancer"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT03567642",
+      "phases": [
+        "PHASE1"
+      ],
+      "sponsor": "Memorial Sloan Kettering Cancer Center",
+      "status": "COMPLETED",
+      "study_type": "INTERVENTIONAL",
+      "title": "A Study of the Combination of Osimertinib, Platinum and Etoposide for Patients With Metastatic EGFR Mutant Lung Cancers",
+      "url": "https://clinicaltrials.gov/study/NCT03567642"
+    },
+    {
+      "conditions": [
+        "Tobacco Use"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT08002046",
+      "phases": [
+        "NA"
+      ],
+      "sponsor": "University of Wisconsin, Madison",
+      "status": "NOT_YET_RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "Randomized Rollout Trial of Implementation Strategies to Promote Smoking Treatment for Salvation Army Participants",
+      "url": "https://clinicaltrials.gov/study/NCT08002046"
+    },
+    {
+      "conditions": [
+        "Breast Cancer Metastatic Breast Cancer",
+        "HER2-negative Breast Cancer"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT06691035",
+      "phases": [
+        "PHASE1"
+      ],
+      "sponsor": "H. Lee Moffitt Cancer Center and Research Institute",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "Immunologic Targeting of ESR1 Receptor for Hormone Receptor Expressing Metastatic Breast Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT06691035"
+    },
+    {
+      "conditions": [
+        "Penile Carcinoma"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT05526989",
+      "phases": [
+        "PHASE2"
+      ],
+      "sponsor": "H. Lee Moffitt Cancer Center and Research Institute",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "Study of the Combination Dostarlimab With Niraparib In Patients With Penile Carcinoma",
+      "url": "https://clinicaltrials.gov/study/NCT05526989"
+    },
+    {
+      "conditions": [
+        "Locally Advanced Cervical Carcinoma"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT06529809",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "sponsor": "Washington University School of Medicine",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "Accelerated Brachytherapy Forward Chemo Radiation Therapy (ABC-RT) for Locally-advanced Cervical Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT06529809"
+    },
+    {
+      "conditions": [
+        "Head and Neck Cancer"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT02919683",
+      "phases": [
+        "PHASE2"
+      ],
+      "sponsor": "Dana-Farber Cancer Institute",
+      "status": "COMPLETED",
+      "study_type": "INTERVENTIONAL",
+      "title": "Window Study of Nivolumab With or Without Ipilimumab in Squamous Cell Carcinoma of the Oral Cavity",
+      "url": "https://clinicaltrials.gov/study/NCT02919683"
+    },
+    {
+      "conditions": [
+        "NAFLD"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT04186260",
+      "phases": [
+        "NA"
+      ],
+      "sponsor": "University of Arizona",
+      "status": "COMPLETED",
+      "study_type": "INTERVENTIONAL",
+      "title": "A Gender and Culturally Specific Approach to Reduce NAFLD in Mexican-American Men",
+      "url": "https://clinicaltrials.gov/study/NCT04186260"
+    },
+    {
+      "conditions": [
+        "Unresectable or Metastatic Hepatocellular Carcinoma",
+        "Child-Pugh A Hepatocellular Carcinoma",
+        "Failure of First-Line Treatment That Included an Approved Anti PD-(L)1 Compound"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT07219459",
+      "phases": [
+        "PHASE2"
+      ],
+      "sponsor": "CatalYm GmbH",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "Visugromab, Nivolumab and Lenvatinib Compared to Double Placebo and Lenvatinib in Unresectable or Metastatic Hepatocellular Carcinoma Post Anti-PD-(L)1 Failure",
+      "url": "https://clinicaltrials.gov/study/NCT07219459"
+    },
+    {
+      "conditions": [
+        "Colorectal Cancer Stage II",
+        "Colorectal Cancer Stage III"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT04486378",
+      "phases": [
+        "PHASE2"
+      ],
+      "sponsor": "BioNTech SE",
+      "status": "TERMINATED",
+      "study_type": "INTERVENTIONAL",
+      "title": "A Phase II Clinical Trial Comparing the Efficacy of RO7198457 Versus Watchful Waiting in Patients With ctDNA-positive, Resected Stage II (High Risk) and Stage III Colorectal Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT04486378"
+    },
+    {
+      "conditions": [
+        "Refractory Differentiated Thyroid Gland Carcinoma"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT06475989",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "ECOG-ACRIN Cancer Research Group",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "Study of Targeted Therapy vs. Chemotherapy in Patients With Thyroid Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT06475989"
+    },
+    {
+      "conditions": [
+        "Prostatic Neoplasms"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT02257736",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "Aragon Pharmaceuticals, Inc.",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "An Efficacy and Safety Study of Apalutamide (JNJ-56021927) in Combination With Abiraterone Acetate and Prednisone Versus Abiraterone Acetate and Prednisone in Participants With Chemotherapy-naive Metastatic Castration-resistant Prostate Cancer (mCRPC)",
+      "url": "https://clinicaltrials.gov/study/NCT02257736"
+    },
+    {
+      "conditions": [
+        "Human Papillomavirus"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT05026138",
+      "phases": [],
+      "sponsor": "National Institute of Allergy and Infectious Diseases (NIAID)",
+      "status": "RECRUITING",
+      "study_type": "OBSERVATIONAL",
+      "title": "Natural History, Epidemiology and Pathogenesis of Severe HPV-Related Diseases (Neptune)",
+      "url": "https://clinicaltrials.gov/study/NCT05026138"
+    },
+    {
+      "conditions": [
+        "Cutaneous Melanoma"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT07068074",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "ECOG-ACRIN Cancer Research Group",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "Comparing the Effectiveness of Less Invasive Procedures With the Current Standard of Care for the Treatment of Older Adults With Early-Stage Melanoma",
+      "url": "https://clinicaltrials.gov/study/NCT07068074"
+    },
+    {
+      "conditions": [
+        "Acute Myeloid Leukemia"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT06969430",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "sponsor": "Debiopharm International SA",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "A Study to Assess the Safety, Tolerability, and Antileukemic Activity of Debio 1562M in Participants With Acute Myeloid Leukemia (AML)",
+      "url": "https://clinicaltrials.gov/study/NCT06969430"
+    },
+    {
+      "conditions": [
+        "Glioma",
+        "Glioblastoma",
+        "High Grade Glioma",
+        "Low Grade Glioma",
+        "Malignant Glioma"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT03718767",
+      "phases": [
+        "PHASE2"
+      ],
+      "sponsor": "National Cancer Institute (NCI)",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "Nivolumab in Patients With IDH-Mutant Gliomas With and Without Hypermutator Phenotype",
+      "url": "https://clinicaltrials.gov/study/NCT03718767"
+    },
+    {
+      "conditions": [
+        "Chronic Lymphocytic Leukemia",
+        "Mantle Cell Lymphoma",
+        "Follicular Lymphoma",
+        "Richter Transformation Lymphoma"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT05458297",
+      "phases": [
+        "PHASE2"
+      ],
+      "sponsor": "Merck Sharp & Dohme LLC",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "A Study of Zilovertamab Vedotin (MK-2140) as Monotherapy and in Combination in Participants With Aggressive and Indolent B-cell Malignancies (MK-2140-006)",
+      "url": "https://clinicaltrials.gov/study/NCT05458297"
+    },
+    {
+      "conditions": [
+        "Gestational Trophoblastic Neoplasia"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT07989618",
+      "phases": [
+        "PHASE2"
+      ],
+      "sponsor": "Peking Union Medical College Hospital",
+      "status": "NOT_YET_RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "Actinomycin D and Etoposide Combined With Sintilimab for High-Risk Gestational Trophoblastic Neoplasia",
+      "url": "https://clinicaltrials.gov/study/NCT07989618"
+    },
+    {
+      "conditions": [
+        "NSCLC"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT08008325",
+      "phases": [
+        "PHASE2"
+      ],
+      "sponsor": "Peking University Cancer Hospital & Institute",
+      "status": "NOT_YET_RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "A Prospective, Multicenter Phase II Clinical Trial of Double-dose Firmonertinib as First-line Therapy for NSCLC With EGFR-sensitizing Mutations and Concurrent Tumor Suppressor Gene Co-mutations",
+      "url": "https://clinicaltrials.gov/study/NCT08008325"
+    },
+    {
+      "conditions": [
+        "CLL",
+        "Chronic Lymphocytic Leukemia",
+        "SLL"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT06846671",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "BeOne Medicines",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "A Study of Tacabrutideg (BGB-16673) Compared to Investigator's Choice in Participants With Chronic Lymphocytic Leukemia or Small Lymphocytic Lymphoma Previously Exposed to Both Bruton Tyrosine Kinase (BTK) and B-cell Leukemia/Lymphoma 2 Protein (BCL2) Inhibitors",
+      "url": "https://clinicaltrials.gov/study/NCT06846671"
+    },
+    {
+      "conditions": [
+        "Pancreatic Ductal Adenocarcinoma (PDAC)",
+        "G12D Mutated KRAS"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT07644559",
+      "phases": [
+        "PHASE2"
+      ],
+      "sponsor": "Verastem, Inc.",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "A Phase 2 Study of VS-7375 in Patients With KRAS G12D-Mutated Pancreatic Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT07644559"
+    },
+    {
+      "conditions": [
+        "Recurrent Burkitt Lymphoma",
+        "Recurrent High Grade B-Cell Lymphoma With MYC and BCL2 Rearrangements",
+        "Refractory Burkitt Lymphoma",
+        "Refractory High Grade B-Cell Lymphoma With MYC and BCL2 Rearrangements"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT07724457",
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "sponsor": "National Cancer Institute (NCI)",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "Testing the Addition of a New Anti-Cancer Drug, Glofitamab to Usual Chemotherapy for Burkitt and Double Hit Lymphoma",
+      "url": "https://clinicaltrials.gov/study/NCT07724457"
+    },
+    {
+      "conditions": [
+        "Metastatic Pancreatic Ductal Adenocarcinoma"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT04888312",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "sponsor": "Alligator Bioscience AB",
+      "status": "COMPLETED",
+      "study_type": "INTERVENTIONAL",
+      "title": "Safety and Efficacy of Mitazalimab in Combination With Chemotherapy in Pancreatic Cancer Patients",
+      "url": "https://clinicaltrials.gov/study/NCT04888312"
+    },
+    {
+      "conditions": [
+        "Polycythemia Vera"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT07722611",
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "sponsor": "Merck Sharp & Dohme LLC",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "A Clinical Trial of Bomedemstat in Participants With Polycythemia Vera (MK-3543-025).",
+      "url": "https://clinicaltrials.gov/study/NCT07722611"
+    },
+    {
+      "conditions": [
+        "Plasma Cell Myeloma"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT08006804",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "Sanofi",
+      "status": "NOT_YET_RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "Isatuximab and Linvoseltamab in Transplant-ineligible or Transplant-deferred Participants With NDMM",
+      "url": "https://clinicaltrials.gov/study/NCT08006804"
+    },
+    {
+      "conditions": [
+        "Recurrent Glioblastoma, IDH-Wildtype",
+        "Recurrent MGMT-Methylated Glioblastoma"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT05432804",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "sponsor": "National Cancer Institute (NCI)",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "Testing the Addition of an Anti-cancer Drug, Selinexor, to the Usual Chemotherapy Treatment (Temozolomide) for Brain Tumors That Have Returned After Previous Treatment",
+      "url": "https://clinicaltrials.gov/study/NCT05432804"
+    },
+    {
+      "conditions": [
+        "Left-sided Colorectal Cancer"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT07702032",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "Genmab",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "Study of Petosemtamab Plus Chemotherapy Versus Cetuximab Plus Chemotherapy in RAS and BRAF Wild-type, Unresectable or Metastatic, Left-sided Colorectal Cancer (LiGeR-CRC1)",
+      "url": "https://clinicaltrials.gov/study/NCT07702032"
+    },
+    {
+      "conditions": [
+        "Lung Cancer"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT04988607",
+      "phases": [
+        "PHASE2"
+      ],
+      "sponsor": "Guangdong Association of Clinical Trials",
+      "status": "COMPLETED",
+      "study_type": "INTERVENTIONAL",
+      "title": "Osimertinib Plus Bevacizumab in Untreated EGFR Exon21 L858R Mutated NSCLC",
+      "url": "https://clinicaltrials.gov/study/NCT04988607"
+    },
+    {
+      "conditions": [
+        "Generalized Myasthenia Gravis"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT08008975",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "Beijing Mabworks Biotech Co., Ltd.",
+      "status": "NOT_YET_RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "MIL62 in Generalized Myasthenia Gravis",
+      "url": "https://clinicaltrials.gov/study/NCT08008975"
+    },
+    {
+      "conditions": [
+        "Neoplasms",
+        "Neoplasm Metastasis",
+        "Neoplastic Processes",
+        "Pathologic Processes"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT07944144",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "sponsor": "Ipsen",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "A Phase I/II Study to Learn About the Safety and Effects of a New Medicine Called IPN60350 Alone or in Combination With Other Anticancer Therapies in Adults With Locally Advanced or Metastatic Solid Tumors",
+      "url": "https://clinicaltrials.gov/study/NCT07944144"
+    },
+    {
+      "conditions": [
+        "Solid Tumor, Adult",
+        "Solid Tumor",
+        "Pancreatic Cancer",
+        "Pancreatic Neoplasms",
+        "Pancreas Cancer",
+        "Non Small Cell Lung Cancer",
+        "Non Small Cell Lung Cancer Recurrent",
+        "Non-Small Cell Squamous Lung Cancer",
+        "NSCLC",
+        "NSCLC, Recurrent",
+        "Colorectal Cancer",
+        "Colorectal Neoplasms",
+        "Colorectal Adenocarcinoma",
+        "CRC",
+        "Colorectal Cancer Metastatic",
+        "Cancer"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT05736731",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "sponsor": "A2 Biotherapeutics Inc.",
+      "status": "COMPLETED",
+      "study_type": "INTERVENTIONAL",
+      "title": "A Study to Evaluate the Safety and Efficacy of A2B530, a Logic-gated CAR T, in Participants With Solid Tumors That Express CEA and Have Lost HLA-A*02 Expression",
+      "url": "https://clinicaltrials.gov/study/NCT05736731"
+    },
+    {
+      "conditions": [
+        "Advanced Solid Tumors"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT08007831",
+      "phases": [
+        "PHASE1"
+      ],
+      "sponsor": "Shaoxing Salvectors Biotechnology LTD.",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "A Phase I Study of Intratumoral YB1-X7 in Patients With Advanced Solid Tumors",
+      "url": "https://clinicaltrials.gov/study/NCT08007831"
+    },
+    {
+      "conditions": [
+        "Colon Adenocarcinoma",
+        "Rectal Adenocarcinoma"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT06997497",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "Merck Sharp & Dohme LLC",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "A Clinical Study of Calderasib (MK-1084) With Targeted Therapy and Chemotherapy in People With Colorectal Cancer (MK-1084-012/KANDLELIT-012)",
+      "url": "https://clinicaltrials.gov/study/NCT06997497"
+    },
+    {
+      "conditions": [
+        "Non-small Cell Lung Cancer"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT05668988",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "Dizal Pharmaceuticals",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "A Study of DZD9008 Versus Platinum-Based Doublet Chemotherapy in Local Advanced or Metastatic Non-small Cell Lung Cancer (WU-KONG28)",
+      "url": "https://clinicaltrials.gov/study/NCT05668988"
+    },
+    {
+      "conditions": [
+        "Non-Small Cell Lung Cancer",
+        "Melanoma (Skin Cancer)"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT07376512",
+      "phases": [],
+      "sponsor": "Centre Georges Francois Leclerc",
+      "status": "RECRUITING",
+      "study_type": "OBSERVATIONAL",
+      "title": "Predicting Response to Anti-PD-1/PD-L1 Immunotherapy by Plasma Extracellular Vesicle Analysis",
+      "url": "https://clinicaltrials.gov/study/NCT07376512"
+    },
+    {
+      "conditions": [
+        "Education, Medical"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT05817370",
+      "phases": [],
+      "sponsor": "University of Maryland, Baltimore",
+      "status": "RECRUITING",
+      "study_type": "OBSERVATIONAL",
+      "title": "Implementation of Anal Cancer Screening and Treatment in Nigeria",
+      "url": "https://clinicaltrials.gov/study/NCT05817370"
+    },
+    {
+      "conditions": [
+        "Metastatic Non-Squamous Non-Small Cell Lung Cancer",
+        "Adult Solid Tumor"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT07246863",
+      "phases": [
+        "PHASE2"
+      ],
+      "sponsor": "CatalYm GmbH",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "Trial Investigating Visugromab and Nivolumab With or Without Docetaxel in 2L Treatment of Participants With Metastatic NSCLC",
+      "url": "https://clinicaltrials.gov/study/NCT07246863"
+    },
+    {
+      "conditions": [
+        "Diarrhea",
+        "Enterocolitis"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT06801067",
+      "phases": [
+        "PHASE1"
+      ],
+      "sponsor": "Memorial Sloan Kettering Cancer Center",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "A Study of SER-155 to Treat Diarrhea in People on Immunotherapy",
+      "url": "https://clinicaltrials.gov/study/NCT06801067"
+    },
+    {
+      "conditions": [
+        "Breast Cancer",
+        "Invasive Breast Carcinoma",
+        "Exosomal microRNA",
+        "Neoadjuvant Chemotherapy Response",
+        "Pathological Complete Response"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT07500129",
+      "phases": [],
+      "sponsor": "Atlas University",
+      "status": "NOT_YET_RECRUITING",
+      "study_type": "OBSERVATIONAL",
+      "title": "Tissue- and Serum-Derived Exosomal microRNAs as Predictors of Neoadjuvant Chemotherapy Response in Breast Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT07500129"
+    },
+    {
+      "conditions": [
+        "Colorectal Cancer (Diagnosis)",
+        "Malnutrition or Risk of Malnutrition"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT07087561",
+      "phases": [
+        "NA"
+      ],
+      "sponsor": "Xiaoqin Luo",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "Short-Term Nutritional Enhancement Combined With Health Education in Postoperative Colorectal Cancer Patients: A Randomized Controlled Trial",
+      "url": "https://clinicaltrials.gov/study/NCT07087561"
+    },
+    {
+      "conditions": [
+        "Prostate Cancer",
+        "Metastatic Castration-resistant Prostate Cancer"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT08008871",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "sponsor": "Haisco Pharmaceutical Group Co., Ltd.",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "Efficacy and Safety of HSK46575 Tablets in Combination With Anticancer Therapy in Participants With Castration-resistant Prostate Cancer (mCRPC)",
+      "url": "https://clinicaltrials.gov/study/NCT08008871"
+    },
+    {
+      "conditions": [
+        "Multiple Genital Warts",
+        "Sexual Transmitted Disease"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT07998211",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "Armed Forces College of Medicine, Cairo, Egypt",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "Newer Immunotherapy Treatments to Multiple Genital Warts",
+      "url": "https://clinicaltrials.gov/study/NCT07998211"
+    },
+    {
+      "conditions": [
+        "Sarcoma"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT07602777",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "sponsor": "GlaxoSmithKline",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "A Study Evaluating the Efficacy and Safety of Risvutatug Rezetecan in Participants With Advanced Sarcomas (EMBOLD Sarcoma-202)",
+      "url": "https://clinicaltrials.gov/study/NCT07602777"
+    },
+    {
+      "conditions": [
+        "Hepatocellular Carcinoma"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT04233840",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "sponsor": "National Taiwan University Hospital",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "P1101 and Anti-PD1(Nivolumab) for After Curative Surgery of Hepatitis B-related Hepatocellular Carcinoma",
+      "url": "https://clinicaltrials.gov/study/NCT04233840"
+    },
+    {
+      "conditions": [
+        "Non-Muscle Invasive Bladder Neoplasms",
+        "Urinary Bladder Neoplasms",
+        "Carcinoma, Transitional Cell, Bladder"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT07511517",
+      "phases": [],
+      "sponsor": "Oslo University Hospital",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "study_type": "OBSERVATIONAL",
+      "title": "BladMetrix Urine Test for Monitoring Recurrence in Non-Muscle Invasive Bladder Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT07511517"
+    },
+    {
+      "conditions": [
+        "Gastrointestinal Neoplasms, Gastrointestinal Stromal Tumors"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT06948955",
+      "phases": [],
+      "sponsor": "Cogent Biosciences, Inc.",
+      "status": "NO_LONGER_AVAILABLE",
+      "study_type": "EXPANDED_ACCESS",
+      "title": "Expanded Access to Bezuclastinib to be Coadministered With Sunitinib for Patients With Gastrointestinal Stromal Tumors",
+      "url": "https://clinicaltrials.gov/study/NCT06948955"
+    },
+    {
+      "conditions": [
+        "Ovarian Cancer",
+        "Peritoneal Cancer",
+        "Fallopian Tube Cancer"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT07743164",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "Merck Sharp & Dohme LLC",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "A Clinical Trial of Raludotatug Deruxtecan (R-DXd) With or Without Bevacizumab in Participants With Ovarian Cancer Who Have Progressed During Treatment With PARP-inhibitors Treatment on First Line Maintenance (MK-5909-008/ENGOT-ov107/GOG-3142 / REJOICE-Ovarian05)",
+      "url": "https://clinicaltrials.gov/study/NCT07743164"
+    },
+    {
+      "conditions": [
+        "Hepatocellular Carcinoma"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT05528952",
+      "phases": [
+        "PHASE2"
+      ],
+      "sponsor": "Centre Hospitalier Universitaire de Besancon",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "Evaluation of the Interest to Combine a CD4 Th1-inducer Cancer Vaccine Derived From Telomerase and Atezolizumab Plus Bevacizumab in Unresectable Hepatocellular Carcinoma",
+      "url": "https://clinicaltrials.gov/study/NCT05528952"
+    },
+    {
+      "conditions": [
+        "Pancreatic Cancer Metastatic to Liver"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT08008832",
+      "phases": [
+        "PHASE2"
+      ],
+      "sponsor": "Shanghai Zhongshan Hospital",
+      "status": "NOT_YET_RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "Chemotherapy Plus Metastasis Ablation vs Chemotherapy Alone for Pancreatic Cancer With Liver Metastases",
+      "url": "https://clinicaltrials.gov/study/NCT08008832"
+    },
+    {
+      "conditions": [
+        "Breast Cancer",
+        "Locally Advanced Breast Cancer (LABC)"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT07516626",
+      "phases": [],
+      "sponsor": "Atlas University",
+      "status": "NOT_YET_RECRUITING",
+      "study_type": "OBSERVATIONAL",
+      "title": "Patient-Derived Organoids to Functionally Characterize Chemotherapy Resistance in Breast Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT07516626"
+    },
+    {
+      "conditions": [
+        "Cancer Surgery"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT06744413",
+      "phases": [
+        "NA"
+      ],
+      "sponsor": "Università Vita-Salute San Raffaele",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "Prehabilitation to Improve Heart Rate Variability (PRIME)",
+      "url": "https://clinicaltrials.gov/study/NCT06744413"
+    },
+    {
+      "conditions": [
+        "Brain Metastases"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT04365374",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "GT Medical Technologies, Inc.",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "Post-Surgical Stereotactic Radiotherapy (SRT) Versus GammaTile-ROADS (Radiation One and Done Study)",
+      "url": "https://clinicaltrials.gov/study/NCT04365374"
+    },
+    {
+      "conditions": [
+        "High-grade Glioma"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT08006661",
+      "phases": [
+        "PHASE2"
+      ],
+      "sponsor": "Jinghai Wan",
+      "status": "NOT_YET_RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "Efficacy and Safety of Trastuzumab Rezetecan for HER2-Expressing (IHC ≥1+) Cerebral High-Grade Glioma After Failure of Standard Therapy: A Single-Arm Phase II Study",
+      "url": "https://clinicaltrials.gov/study/NCT08006661"
+    },
+    {
+      "conditions": [
+        "Multiple Myeloma"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT06910124",
+      "phases": [
+        "PHASE2"
+      ],
+      "sponsor": "Dickran Kazandjian, MD",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "Linvoseltamab in Addition to Lenalidomide (L2) During Maintenance Therapy of NDMM to Deepen Responses or Redrive MRD Negativity After Relapse",
+      "url": "https://clinicaltrials.gov/study/NCT06910124"
+    },
+    {
+      "conditions": [
+        "Breast Neoplasms",
+        "Metastatic Breast Cancer",
+        "Oligoprogression"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT08006960",
+      "phases": [
+        "PHASE2"
+      ],
+      "sponsor": "Fudan University",
+      "status": "NOT_YET_RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "Local Therapy Plus Systemic Therapy Versus Systemic Therapy in Oligoprogressive Metastatic Breast Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT08006960"
+    },
+    {
+      "conditions": [
+        "Cowden's Disease",
+        "Cowden's Syndrome",
+        "Lhermitte-Duclos Disease",
+        "Cerebellum Dysplastic Gangliocytoma",
+        "Bannayan Zonana Syndrome",
+        "Myhre Riley Smith Syndrome",
+        "Riley Smith Syndrome",
+        "PTEN Hamartoma Tumor Syndrome",
+        "Bannayan Riley Ruvalcaba Syndrome"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT07218575",
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "sponsor": "Boston Children's Hospital",
+      "status": "NOT_YET_RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "Double-Blind Trial of Everolimus for Improving Social Abilities in PTEN Germline Mutations",
+      "url": "https://clinicaltrials.gov/study/NCT07218575"
+    },
+    {
+      "conditions": [
+        "Haemangioma",
+        "Diode Laser Therapy"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT08007961",
+      "phases": [
+        "NA"
+      ],
+      "sponsor": "Medical University of Lodz",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "The Use Diode Lasers in the Treatment of Vascular Lesions in the Oral Cavity and Perioral Region",
+      "url": "https://clinicaltrials.gov/study/NCT08007961"
+    },
+    {
+      "conditions": [
+        "HR-positive, HER2-negative Breast Cancer",
+        "TNBC - Triple-Negative Breast Cancer",
+        "Prostate Cancer"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT07730125",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "sponsor": "CoRegen, Inc.",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "Gene-edited T Regulatory Cells (CRG-150) for the Treatment of Relapsed/Refractory Malignancies",
+      "url": "https://clinicaltrials.gov/study/NCT07730125"
+    },
+    {
+      "conditions": [
+        "Head and Neck Cancer",
+        "Head and Neck Squamous Cell Carcinoma",
+        "Oropharynx Cancer",
+        "Oral Cavity Cancer",
+        "Larynx Cancer"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT05793151",
+      "phases": [
+        "NA"
+      ],
+      "sponsor": "Medical University of South Carolina",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "Multi-Site Trial of Navigation vs Treatment as Usual to Improve Initiation of Timely Adjuvant Therapy",
+      "url": "https://clinicaltrials.gov/study/NCT05793151"
+    },
+    {
+      "conditions": [
+        "Colorectal Cancer",
+        "Colorectal Liver Metastases"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT08006999",
+      "phases": [],
+      "sponsor": "City of Hope Medical Center",
+      "status": "RECRUITING",
+      "study_type": "OBSERVATIONAL",
+      "title": "Exosomal MicroRNAs for Predicting Early Recurrence After Surgery for Colorectal Liver Metastases",
+      "url": "https://clinicaltrials.gov/study/NCT08006999"
+    },
+    {
+      "conditions": [
+        "Prostate Cancer (Adenocarcinoma)",
+        "Prostate Brachytherapy",
+        "Stereotactic Body Radiation Therapy (SBRT)",
+        "Dose Escalation: Solid Tumors",
+        "Localized Prostate Cancer"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT07426055",
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "sponsor": "Affidea Nu-med Center of Oncological DIagnostics and Therapy",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "PRO-BOOST-LC: Whole-Gland Boost Strategies Versus SBRT Monotherapy in PSMA-Staged Localized and Locally Advanced Prostate Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT07426055"
+    },
+    {
+      "conditions": [
+        "Head and Neck Cancer"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT07932067",
+      "phases": [
+        "PHASE2"
+      ],
+      "sponsor": "Kevin Contrera",
+      "status": "NOT_YET_RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "Circulating Tumor DNA-Informed Adjuvant Therapy for Intermediate-Risk Head and Neck Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT07932067"
+    },
+    {
+      "conditions": [
+        "Melanoma"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT04996823",
+      "phases": [
+        "PHASE2"
+      ],
+      "sponsor": "H. Lee Moffitt Cancer Center and Research Institute",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "Axitinib + Ipilimumab in Advanced Melanoma",
+      "url": "https://clinicaltrials.gov/study/NCT04996823"
+    },
+    {
+      "conditions": [
+        "Metastatic Malignant Solid Neoplasm",
+        "Metastatic Melanoma",
+        "Pathologic Stage IIIC Cutaneous Melanoma AJCC v8",
+        "Pathologic Stage IV Cutaneous Melanoma AJCC v8",
+        "Recurrent Malignant Solid Neoplasm",
+        "Refractory Malignant Solid Neoplasm",
+        "Uveal Melanoma",
+        "Acral Melanoma",
+        "Neuroendocrine Tumors",
+        "Paraganglioma",
+        "Pheochromocytoma",
+        "Adrenocortical Carcinoma",
+        "Pancreatic Neuroendocrine Tumor",
+        "Thyroid Cancer",
+        "Breast Cancer",
+        "Lung Adenocarcinoma",
+        "Head and Neck Squamous Cell Carcinoma"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT04119024",
+      "phases": [
+        "PHASE1"
+      ],
+      "sponsor": "Anusha Kalbasi",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "Gene Modified Immune Cells After Conditioning Regimen for the Treatment of Stage IIIC or IV Melanoma or Metastatic Solid Tumors",
+      "url": "https://clinicaltrials.gov/study/NCT04119024"
+    },
+    {
+      "conditions": [
+        "Metastatic Hormone-Sensitive Prostate Cance"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT07717099",
+      "phases": [
+        "PHASE2"
+      ],
+      "sponsor": "Alianza multidisciplinar para la investigación de los tumores genitourinarios -GUARD",
+      "status": "NOT_YET_RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "Radium-223 for High-Volume Metastatic Hormone Sensitive Prostate Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT07717099"
+    },
+    {
+      "conditions": [
+        "Acute Myeloid Leukemia",
+        "Acute Myeloid Leukemia Arising From Previous Myelodysplastic/Myeloproliferative Neoplasm",
+        "Acute Myeloid Leukemia Post Cytotoxic Therapy",
+        "Acute Myeloid Leukemia, Myelodysplasia-Related",
+        "Myelodysplastic Syndrome"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT05564390",
+      "phases": [
+        "PHASE2"
+      ],
+      "sponsor": "National Cancer Institute (NCI)",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "MYELOMATCH: A Screening Study to Assign People With Myeloid Cancer to a Treatment Study or Standard of Care Treatment Within myeloMATCH (MyeloMATCH Screening Trial)",
+      "url": "https://clinicaltrials.gov/study/NCT05564390"
+    },
+    {
+      "conditions": [
+        "Breast Cancer"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT05870579",
+      "phases": [
+        "PHASE1"
+      ],
+      "sponsor": "Novartis Pharmaceuticals",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "[177Lu]Lu-NeoB in Combination With Ribociclib and Fulvestrant in Participants With ER+, HER2- and GRPR+ Advanced Breast Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT05870579"
+    },
+    {
+      "conditions": [
+        "Prostate Cancer"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT02489318",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "Aragon Pharmaceuticals, Inc.",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "A Study of Apalutamide (JNJ-56021927, ARN-509) Plus Androgen Deprivation Therapy (ADT) Versus ADT in Participants With mHSPC",
+      "url": "https://clinicaltrials.gov/study/NCT02489318"
+    },
+    {
+      "conditions": [
+        "Small-cell Lung Cancer"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT07218146",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "Zai Lab (Shanghai) Co., Ltd.",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "A Study of ZL-1310 Versus Investigator's Choice of Therapy in Participants With Relapsed Small Cell Lung Cancer (DLLEVATE)",
+      "url": "https://clinicaltrials.gov/study/NCT07218146"
+    },
+    {
+      "conditions": [
+        "Breast Cancer"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT07945548",
+      "phases": [],
+      "sponsor": "Novartis Pharmaceuticals",
+      "status": "RECRUITING",
+      "study_type": "OBSERVATIONAL",
+      "title": "A Study Characterizing the Elevated Liver Enzymes in Ribociclib Treated HR+ HER2- Advanced Breast Cancer Patients Using a Machine Learning Approach With Real-world Data",
+      "url": "https://clinicaltrials.gov/study/NCT07945548"
+    },
+    {
+      "conditions": [
+        "Cancer Related Fatigue",
+        "Breast Cancer"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT04235946",
+      "phases": [
+        "NA"
+      ],
+      "sponsor": "Institut Paoli-Calmettes",
+      "status": "COMPLETED",
+      "study_type": "INTERVENTIONAL",
+      "title": "Feasibility Study of an Adapted and Supported Water Polo Program to Reduce Fatigue Related to Cancer and Improve Psychological and Social Recovery in Patients With Breast Cancer Remission",
+      "url": "https://clinicaltrials.gov/study/NCT04235946"
+    },
+    {
+      "conditions": [
+        "Ovarian Cancer",
+        "Non-small Cell Lung Cancer"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT06303505",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "sponsor": "Gilead Sciences",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "FiH Study to Investigate Safety, PK and Efficacy of the NaPi2b ADC TUB-040 in Patients With PROC or r/r Adenocarcinoma NSCLC",
+      "url": "https://clinicaltrials.gov/study/NCT06303505"
+    },
+    {
+      "conditions": [
+        "Triple Negative Breast Neoplasms"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT06841354",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "Merck Sharp & Dohme LLC",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "A Study of Sacituzumab Tirumotecan (Sac-TMT, MK-2870) as Monotherapy and in Combination With Pembrolizumab (MK-3475) in Participants With Triple-Negative Breast Cancer (MK-2870-011/TroFuse-011)",
+      "url": "https://clinicaltrials.gov/study/NCT06841354"
+    },
+    {
+      "conditions": [
+        "Breast Neoplasms"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT06312176",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "Merck Sharp & Dohme LLC",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "A Study of Sacituzumab Tirumotecan (MK-2870) as a Single Agent and in Combination With Pembrolizumab (MK-3475) Versus Treatment of Physician's Choice in Participants With HR+/HER2- Unresectable Locally Advanced or Metastatic Breast Cancer (MK-2870-010)",
+      "url": "https://clinicaltrials.gov/study/NCT06312176"
+    },
+    {
+      "conditions": [
+        "Neuroendocrine Prostate Cancer (NEPC)",
+        "Metastatic Prostate Adenocarcinoma",
+        "Prostate Cancer"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT07925268",
+      "phases": [
+        "PHASE2"
+      ],
+      "sponsor": "Rahul Aggarwal",
+      "status": "NOT_YET_RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "Study of Ifinatamab Deruxtecan in De Novo or Treatment-Emergent Neuroendocrine Prostate Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT07925268"
+    },
+    {
+      "conditions": [
+        "Glioblastoma"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT04691960",
+      "phases": [
+        "PHASE2"
+      ],
+      "sponsor": "Weill Medical College of Cornell University",
+      "status": "TERMINATED",
+      "study_type": "INTERVENTIONAL",
+      "title": "A Pilot Study of Ketogenic Diet and Metformin in Glioblastoma: Feasibility and Metabolic Imaging",
+      "url": "https://clinicaltrials.gov/study/NCT04691960"
+    },
+    {
+      "conditions": [
+        "Solid Tumors",
+        "Early-Stage Trials",
+        "Biopsy"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT08007259",
+      "phases": [],
+      "sponsor": "Gustave Roussy, Cancer Campus, Grand Paris",
+      "status": "NOT_YET_RECRUITING",
+      "study_type": "OBSERVATIONAL",
+      "title": "Patients' Perception and Acceptance of Mandated and Optional Biopsies in Early-phase Oncology Clinical Trials: an Observational Prospective Study",
+      "url": "https://clinicaltrials.gov/study/NCT08007259"
+    },
+    {
+      "conditions": [
+        "Prostate Cancer"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT07440641",
+      "phases": [
+        "NA"
+      ],
+      "sponsor": "University of Vermont",
+      "status": "ENROLLING_BY_INVITATION",
+      "study_type": "INTERVENTIONAL",
+      "title": "RE-FIT (Remote Exercise for Physical Function in WTC Responders With Prostate Cancer)",
+      "url": "https://clinicaltrials.gov/study/NCT07440641"
+    },
+    {
+      "conditions": [
+        "Pancreatic Neuroendocrine Neoplasm"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT05746182",
+      "phases": [],
+      "sponsor": "University of California, San Francisco",
+      "status": "RECRUITING",
+      "study_type": "OBSERVATIONAL",
+      "title": "Genetic Predisposition Testing Program for Pancreatic Neuroendocrine Neoplasms",
+      "url": "https://clinicaltrials.gov/study/NCT05746182"
+    },
+    {
+      "conditions": [
+        "Papillary Renal Carcinoma",
+        "Variant Histology Urothelial Carcinoma"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT07716917",
+      "phases": [
+        "PHASE2"
+      ],
+      "sponsor": "Alianza multidisciplinar para la investigación de los tumores genitourinarios -GUARD",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "Genitourinary Tumors With Sacituzumab Tirumotecan",
+      "url": "https://clinicaltrials.gov/study/NCT07716917"
+    },
+    {
+      "conditions": [
+        "Prostate Cancer"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT08006856",
+      "phases": [
+        "PHASE1"
+      ],
+      "sponsor": "Beijing Kangchuanglian Biopharmaceutical Technology Research Co., Ltd",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "Study of SYH9016 in Participants With Prostate Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT08006856"
+    },
+    {
+      "conditions": [
+        "Urinary Bladder Neoplasms",
+        "Non-Muscle Invasive Bladder Neoplasms",
+        "Carcinoma in Situ"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT06833073",
+      "phases": [
+        "PHASE2"
+      ],
+      "sponsor": "Merck Sharp & Dohme LLC",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "A Clinical Study of Intismeran Autogene (V940) and BCG in People With Bladder Cancer (V940-011/INTerpath-011)",
+      "url": "https://clinicaltrials.gov/study/NCT06833073"
+    },
+    {
+      "conditions": [
+        "Bile Duct Cancer"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT08006895",
+      "phases": [],
+      "sponsor": "Shanghai Zhongshan Hospital",
+      "status": "RECRUITING",
+      "study_type": "OBSERVATIONAL",
+      "title": "Research on Building a Multimodal, Full-Lifecycle Specialized Cohort and Biobank for Biliary Tract Malignancies",
+      "url": "https://clinicaltrials.gov/study/NCT08006895"
+    },
+    {
+      "conditions": [
+        "Renal Cancer"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT03849820",
+      "phases": [
+        "NA"
+      ],
+      "sponsor": "Intuitive Surgical",
+      "status": "TERMINATED",
+      "study_type": "INTERVENTIONAL",
+      "title": "Open vs Robotic Assisted Partial Nephrectomy",
+      "url": "https://clinicaltrials.gov/study/NCT03849820"
+    },
+    {
+      "conditions": [
+        "Early-Stage Breast Cancer"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT07483996",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "Franciscus Gasthuis & Vlietland (Hospital)",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "Cryoablation Versus Lumpectomy in Early-Stage Breast Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT07483996"
+    },
+    {
+      "conditions": [
+        "Advanced Non-Small Cell Lung Cancer",
+        "Squamous Cell Carcinoma",
+        "Advanced NSCLC",
+        "Adenosquamous Carcinoma",
+        "Adenocarcinoma"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT02133196",
+      "phases": [
+        "PHASE2"
+      ],
+      "sponsor": "National Cancer Institute (NCI)",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "T Cell Receptor Immunotherapy for Patients With Metastatic Non-Small Cell Lung Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT02133196"
+    },
+    {
+      "conditions": [
+        "Non-small Cell Lung Cancer"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT07431827",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "Merck Sharp & Dohme LLC",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "MK-3475A±Calderasib (MK-1084) in Completely Resected Stage IIA-IIIB (N2) KRAS G12Cm NSCLC (MK-1084-013)",
+      "url": "https://clinicaltrials.gov/study/NCT07431827"
+    },
+    {
+      "conditions": [
+        "Peritoneal Cancer",
+        "Ovarian Cancer",
+        "Fallopian Tube Cancer"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT02873962",
+      "phases": [
+        "PHASE2"
+      ],
+      "sponsor": "Dana-Farber Cancer Institute",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "A Phase II Study Of Nivolumab/ Bevacizumab/Rucaparib",
+      "url": "https://clinicaltrials.gov/study/NCT02873962"
+    },
+    {
+      "conditions": [
+        "Solid Tumor",
+        "Solid Tumours",
+        "Solid Tumor Malignancies"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT08008247",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "sponsor": "BioCombo Therapeutics Shanghai Limited",
+      "status": "NOT_YET_RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "title": "A Study of BCT-001 in Trial Participants With Advanced or Metastatic Solid Tumors",
+      "url": "https://clinicaltrials.gov/study/NCT08008247"
+    },
+    {
+      "conditions": [
+        "Prostate Cancer"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT01987999",
+      "phases": [
+        "PHASE2"
+      ],
+      "sponsor": "Optimal Health Research",
+      "status": "COMPLETED",
+      "study_type": "INTERVENTIONAL",
+      "title": "A Nutraceutical Intervention in Patients With Previously Untreated Human Prostate Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT01987999"
+    },
+    {
+      "conditions": [
+        "Locoregional Recurrence",
+        "Breast Cancer",
+        "Re-irradiation",
+        "Hyperthermia"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT06452485",
+      "phases": [],
+      "sponsor": "Amsterdam UMC, location VUmc",
+      "status": "RECRUITING",
+      "study_type": "OBSERVATIONAL",
+      "title": "Postoperative Re-irradiaTion With and Without HYPERthermia, or Surgery Only: Toxicity, Quality of Life and Survival in Patients With Locoregional Recurrent Breast Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT06452485"
+    },
+    {
+      "conditions": [
+        "HPV Vaccination",
+        "Uptake Vaccination",
+        "Series Completion"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT07217145",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "University of Utah",
+      "status": "COMPLETED",
+      "study_type": "INTERVENTIONAL",
+      "title": "PREVENT HPV -Related Cancers Trial",
+      "url": "https://clinicaltrials.gov/study/NCT07217145"
+    },
+    {
+      "conditions": [
+        "Refractory Solid Tumors",
+        "Relapsed Solid Tumors"
+      ],
+      "last_update": "2026-12-22",
+      "nct_id": "NCT06150365",
+      "phases": [
+        "EARLY_PHASE1"
+      ],
+      "sponsor": "Cancer Institute and Hospital, Chinese Academy of Medical Sciences",
+      "status": "COMPLETED",
+      "study_type": "INTERVENTIONAL",
+      "title": "Personalized KSX01-TCRT in Patients With Advanced Solid Tumors",
+      "url": "https://clinicaltrials.gov/study/NCT06150365"
+    }
+  ],
+  "window_end": "2026-12-22",
+  "window_start": "2026-12-19"
 }
